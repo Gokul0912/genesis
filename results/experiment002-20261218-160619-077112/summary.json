@@ -1,0 +1,23 @@
+{
+  "baseline": {
+    "exact": 10,
+    "worlds": 12,
+    "candidates": 113163,
+    "seconds": 0.413469500024803
+  },
+  "genesis": {
+    "exact": 12,
+    "worlds": 12,
+    "candidates": 3440,
+    "seconds": 0.010855900007300079
+  },
+  "concepts": [
+    "('+', 'x', 'y')",
+    "('*', ('+', 'x', 'y'), ('+', 'x', 'y'))",
+    "('*', 'x', 'y')",
+    "('+', ('*', 'x', 'y'), 2)"
+  ],
+  "source_candidates": 21406,
+  "both_solved": 10,
+  "paired_candidate_saving": 7.0127863612147046
+}

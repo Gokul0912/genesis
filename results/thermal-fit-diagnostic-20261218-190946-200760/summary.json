@@ -1,0 +1,13 @@
+{
+  "worlds": 48,
+  "new_measurements": 0,
+  "previous_correct": 21,
+  "refined_correct": 42,
+  "grid_above_twice_noise": 37,
+  "refined_above_twice_noise": 0,
+  "grid_residual": 1.3132628077324726,
+  "refined_residual": 0.40885898139390936,
+  "oracle_residual": 0.39023132502653285,
+  "previous_forecast_rmse": 1.0061410955275556,
+  "refined_forecast_rmse": 0.16364508748913173
+}

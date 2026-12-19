@@ -1,0 +1,177 @@
+[
+  {
+    "status": "needs_experiment",
+    "leading_mechanism": "single_radiation",
+    "confidence": 0.9999856747099004,
+    "confidence_threshold": 1.01,
+    "runs": 2,
+    "sensor_readings": 8,
+    "hypotheses": [
+      {
+        "mechanism": "single_radiation",
+        "posterior": 0.9999856747099004,
+        "expected_temperature_rise_kelvin": [
+          19.53178619804993,
+          35.327544238485245,
+          35.82543213886879,
+          33.80510133222714
+        ]
+      },
+      {
+        "mechanism": "two_node_linear",
+        "posterior": 1.4325290099534902e-05,
+        "expected_temperature_rise_kelvin": [
+          19.26964713651666,
+          34.661475980664726,
+          35.102429128940265,
+          33.36529606316304
+        ]
+      }
+    ],
+    "proposed_action": 52,
+    "proposed_heater_watts_and_fan": [
+      [
+        60.0,
+        1.0
+      ],
+      [
+        60.0,
+        1.0
+      ],
+      [
+        100.0,
+        0.0
+      ],
+      [
+        25.0,
+        0.0
+      ],
+      [
+        60.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        60.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "status": "needs_experiment",
+    "leading_mechanism": "two_node_linear",
+    "confidence": 0.9999999999999999,
+    "confidence_threshold": 1.01,
+    "runs": 2,
+    "sensor_readings": 8,
+    "hypotheses": [
+      {
+        "mechanism": "two_node_linear",
+        "posterior": 0.9999999999999999,
+        "expected_temperature_rise_kelvin": [
+          21.7328030137856,
+          43.43568873966126,
+          59.27497661967488,
+          88.07769431558326
+        ]
+      }
+    ],
+    "proposed_action": 0,
+    "proposed_heater_watts_and_fan": [
+      [
+        100.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        100.0,
+        1.0
+      ],
+      [
+        25.0,
+        0.0
+      ],
+      [
+        25.0,
+        1.0
+      ],
+      [
+        100.0,
+        1.0
+      ],
+      [
+        100.0,
+        0.0
+      ],
+      [
+        100.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "status": "needs_experiment",
+    "leading_mechanism": "two_node_linear",
+    "confidence": 1.0,
+    "confidence_threshold": 1.01,
+    "runs": 2,
+    "sensor_readings": 8,
+    "hypotheses": [
+      {
+        "mechanism": "two_node_linear",
+        "posterior": 1.0,
+        "expected_temperature_rise_kelvin": [
+          16.790140135232377,
+          34.65651460358629,
+          48.83553976099432,
+          73.54309947029333
+        ]
+      }
+    ],
+    "proposed_action": 0,
+    "proposed_heater_watts_and_fan": [
+      [
+        100.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        100.0,
+        1.0
+      ],
+      [
+        25.0,
+        0.0
+      ],
+      [
+        25.0,
+        1.0
+      ],
+      [
+        100.0,
+        1.0
+      ],
+      [
+        100.0,
+        0.0
+      ],
+      [
+        100.0,
+        1.0
+      ]
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "seed": 20270117,
+  "worlds": 96,
+  "readings_per_run": 4,
+  "initial_probe": [
+    [
+      100.0,
+      0.0
+    ],
+    [
+      100.0,
+      0.0
+    ],
+    [
+      100.0,
+      0.0
+    ],
+    [
+      100.0,
+      0.0
+    ],
+    [
+      100.0,
+      0.0
+    ],
+    [
+      100.0,
+      0.0
+    ],
+    [
+      100.0,
+      0.0
+    ],
+    [
+      100.0,
+      0.0
+    ]
+  ],
+  "arms": {
+    "fixed_pair": {
+      "correct": 81,
+      "wrong": 6,
+      "abstained": 9,
+      "mean_runs": 2.0,
+      "cutoff": 0.7,
+      "calibration_correct": 56,
+      "calibration_confirmed": 61,
+      "forced_correct": 83,
+      "distinct_second_tests": 1,
+      "total_runs": 192,
+      "total_readings": 768
+    },
+    "adaptive_pair": {
+      "correct": 83,
+      "wrong": 12,
+      "abstained": 1,
+      "mean_runs": 2.0,
+      "cutoff": 0.5,
+      "calibration_correct": 58,
+      "calibration_confirmed": 63,
+      "forced_correct": 84,
+      "distinct_second_tests": 9,
+      "total_runs": 192,
+      "total_readings": 768
+    },
+    "baseline": {
+      "correct": 88,
+      "wrong": 6,
+      "abstained": 2,
+      "mean_runs": 4.458333333333333,
+      "total_runs": 428,
+      "total_readings": 1712
+    }
+  }
+}

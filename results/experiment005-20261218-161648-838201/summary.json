@@ -1,0 +1,78 @@
+{
+  "seed": 20261218,
+  "source_candidates": 91800,
+  "source_seconds": 1.1832783999852836,
+  "concepts": [
+    "('*', 'x', 'y')",
+    "('+', 'x', 'y')",
+    "('exp', ('*', 'x', 'y'))",
+    "('sin', ('+', 'x', 'y'))"
+  ],
+  "budget": 25000,
+  "all": {
+    "primitive": {
+      "exact": 19,
+      "worlds": 24,
+      "candidates": 265777,
+      "seconds": 4.173384099965915
+    },
+    "unconditional": {
+      "exact": 18,
+      "worlds": 24,
+      "candidates": 202668,
+      "seconds": 3.2079859998775646
+    },
+    "adaptive": {
+      "exact": 19,
+      "worlds": 24,
+      "candidates": 262641,
+      "seconds": 4.915594800142571
+    }
+  },
+  "related": {
+    "primitive": {
+      "exact": 7,
+      "worlds": 12,
+      "candidates": 208308,
+      "seconds": 3.093620300060138
+    },
+    "unconditional": {
+      "exact": 8,
+      "worlds": 12,
+      "candidates": 105441,
+      "seconds": 1.4485965999774635
+    },
+    "adaptive": {
+      "exact": 7,
+      "worlds": 12,
+      "candidates": 204644,
+      "seconds": 3.9375694001792
+    }
+  },
+  "unrelated": {
+    "primitive": {
+      "exact": 12,
+      "worlds": 12,
+      "candidates": 57469,
+      "seconds": 1.079763799905777
+    },
+    "unconditional": {
+      "exact": 10,
+      "worlds": 12,
+      "candidates": 97227,
+      "seconds": 1.7593893999001011
+    },
+    "adaptive": {
+      "exact": 12,
+      "worlds": 12,
+      "candidates": 57997,
+      "seconds": 0.9780253999633715
+    }
+  },
+  "paired_common_solved": 19,
+  "paired_candidate_ratio": 1.0227839088643644,
+  "adaptive_routes": {
+    "direct_reuse": 3,
+    "primitive_fallback": 21
+  }
+}

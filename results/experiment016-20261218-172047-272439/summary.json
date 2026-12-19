@@ -1,0 +1,36 @@
+{
+  "seed": 20261228,
+  "worlds": 12,
+  "budget": 12,
+  "candidate_models": 3617,
+  "by_measurements": {
+    "6": {
+      "two_stage": {
+        "structure_correct": 2,
+        "endpoint_rmse": 0.07600551946916047,
+        "mean_a_error": 0.06555301506107934,
+        "mean_c_error": 0.07042329858126377
+      },
+      "continuous_active": {
+        "structure_correct": 1,
+        "endpoint_rmse": 0.07463987507615409,
+        "mean_a_error": 0.09889403725467394,
+        "mean_c_error": 0.08861743395822697
+      }
+    },
+    "12": {
+      "two_stage": {
+        "structure_correct": 4,
+        "endpoint_rmse": 0.07806794577720987,
+        "mean_a_error": 0.06561560781460268,
+        "mean_c_error": 0.0666685477074902
+      },
+      "continuous_active": {
+        "structure_correct": 7,
+        "endpoint_rmse": 0.048082402604123796,
+        "mean_a_error": 0.0661670564587926,
+        "mean_c_error": 0.06059389639093249
+      }
+    }
+  }
+}

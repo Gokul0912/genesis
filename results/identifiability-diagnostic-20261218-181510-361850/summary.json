@@ -1,0 +1,30 @@
+{
+  "distinct_failure_pairs": 7,
+  "new_measurements": 0,
+  "lattice_actions": 15625,
+  "extra_continuous_actions": 8192,
+  "required_binary_kl_nats": 1.7577796618689758,
+  "fixed_repeat_limit": 512,
+  "variants": {
+    "history_fit": {
+      "lattice_lower_bound_min": 1,
+      "lattice_lower_bound_max": 14,
+      "sampled_repeat_min": 1,
+      "sampled_repeat_max": 26,
+      "pairs_with_lattice_lower_bound_above_12": 1,
+      "pairs_with_lattice_lower_bound_above_24": 0,
+      "pairs_with_sampled_fixed_repeats_above_12": 4,
+      "pairs_with_sampled_fixed_repeats_above_24": 1
+    },
+    "least_separated": {
+      "lattice_lower_bound_min": 2,
+      "lattice_lower_bound_max": 71,
+      "sampled_repeat_min": 4,
+      "sampled_repeat_max": 136,
+      "pairs_with_lattice_lower_bound_above_12": 3,
+      "pairs_with_lattice_lower_bound_above_24": 2,
+      "pairs_with_sampled_fixed_repeats_above_12": 3,
+      "pairs_with_sampled_fixed_repeats_above_24": 3
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "seed": 20261229,
+  "fresh": true,
+  "worlds": 24,
+  "budget": 24,
+  "candidate_models": 3614,
+  "by_measurements": {
+    "6": {
+      "two_stage": {
+        "structure_correct": 4,
+        "shortlist_contains_truth": 12,
+        "endpoint_rmse": 0.10850446708811133,
+        "mean_a_error": 0.08928627037378851,
+        "mean_c_error": 0.06662265899052684
+      },
+      "continuous_active": {
+        "structure_correct": 10,
+        "shortlist_contains_truth": 14,
+        "endpoint_rmse": 0.07286670830928975,
+        "mean_a_error": 0.07671650185435212,
+        "mean_c_error": 0.07293871747921646
+      }
+    },
+    "12": {
+      "two_stage": {
+        "structure_correct": 11,
+        "shortlist_contains_truth": 16,
+        "endpoint_rmse": 0.06011043719190414,
+        "mean_a_error": 0.05931643380849517,
+        "mean_c_error": 0.05187816963935277
+      },
+      "continuous_active": {
+        "structure_correct": 11,
+        "shortlist_contains_truth": 15,
+        "endpoint_rmse": 0.06176766499405701,
+        "mean_a_error": 0.05632515521078737,
+        "mean_c_error": 0.06107473746350698
+      }
+    },
+    "24": {
+      "two_stage": {
+        "structure_correct": 12,
+        "shortlist_contains_truth": 17,
+        "endpoint_rmse": 0.04358444303707385,
+        "mean_a_error": 0.0464873308072233,
+        "mean_c_error": 0.043535638536928954
+      },
+      "continuous_active": {
+        "structure_correct": 14,
+        "shortlist_contains_truth": 17,
+        "endpoint_rmse": 0.04598451887884277,
+        "mean_a_error": 0.04403836732675067,
+        "mean_c_error": 0.048250149048016965
+      }
+    }
+  }
+}

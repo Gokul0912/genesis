@@ -1,0 +1,35 @@
+{
+  "source": "experiment017-20261218-172444-512611",
+  "worlds": 24,
+  "unique_structures": 904,
+  "parameter_grid": 63,
+  "new_measurements": 0,
+  "original_retained": 17,
+  "original_correct": 14,
+  "previously_excluded": 7,
+  "excluded_truth_beats_original": 7,
+  "fine_retained": 24,
+  "fine_correct": 16,
+  "plausible_contains_truth": 24,
+  "mean_plausible_count": 3.5,
+  "coarse_rank_max": 414,
+  "fine_rank_max": 11,
+  "retention_by_shortlist": {
+    "24": {
+      "coarse": 17,
+      "fine": 24
+    },
+    "48": {
+      "coarse": 18,
+      "fine": 24
+    },
+    "96": {
+      "coarse": 19,
+      "fine": 24
+    },
+    "192": {
+      "coarse": 22,
+      "fine": 24
+    }
+  }
+}

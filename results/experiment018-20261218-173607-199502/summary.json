@@ -1,0 +1,57 @@
+{
+  "seed": 20261230,
+  "worlds": 12,
+  "budget": 18,
+  "structures": 904,
+  "parameter_grid": 63,
+  "by_measurements": {
+    "6": {
+      "parameter_information": {
+        "correct": 7,
+        "retained": 11,
+        "plausible_retained": 10,
+        "mean_plausible": 5.833333333333333,
+        "endpoint_rmse": 0.05017054403272423
+      },
+      "structure_information": {
+        "correct": 4,
+        "retained": 12,
+        "plausible_retained": 11,
+        "mean_plausible": 4.166666666666667,
+        "endpoint_rmse": 0.04795814509509528
+      }
+    },
+    "12": {
+      "parameter_information": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 2.5833333333333335,
+        "endpoint_rmse": 0.01609296204736088
+      },
+      "structure_information": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 2.3333333333333335,
+        "endpoint_rmse": 0.02151708120076062
+      }
+    },
+    "18": {
+      "parameter_information": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 2.0833333333333335,
+        "endpoint_rmse": 0.012124504645785983
+      },
+      "structure_information": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "mean_plausible": 2.1666666666666665,
+        "endpoint_rmse": 0.019174725861432335
+      }
+    }
+  }
+}

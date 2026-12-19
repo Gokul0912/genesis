@@ -1,0 +1,274 @@
+{
+  "seed": 20270103,
+  "worlds": 12,
+  "readings_per_trace": 6,
+  "structures": 904,
+  "by_runs": {
+    "1": {
+      "trace": {
+        "correct": 2,
+        "retained": 12,
+        "endpoint_rmse": 0.055982037280982576
+      }
+    },
+    "2": {
+      "trace": {
+        "correct": 5,
+        "retained": 12,
+        "endpoint_rmse": 0.041632899587871065
+      }
+    },
+    "3": {
+      "endpoint": {
+        "correct": 3,
+        "retained": 6,
+        "endpoint_rmse": 0.1896358226200411
+      },
+      "trace": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.016004573196418327
+      }
+    },
+    "4": {
+      "trace": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.011943311242113244
+      }
+    },
+    "5": {
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.011188396985044662
+      }
+    },
+    "6": {
+      "endpoint": {
+        "correct": 6,
+        "retained": 12,
+        "endpoint_rmse": 0.03469612335851629
+      },
+      "trace": {
+        "correct": 11,
+        "retained": 12,
+        "endpoint_rmse": 0.010194889466465356
+      }
+    },
+    "7": {
+      "trace": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.01117820316221236
+      }
+    },
+    "8": {
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.011141824077138436
+      }
+    },
+    "9": {
+      "endpoint": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.017921185501722
+      },
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.010285515341572292
+      }
+    },
+    "10": {
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.008520520017861471
+      }
+    },
+    "11": {
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.00900653624280115
+      }
+    },
+    "12": {
+      "endpoint": {
+        "correct": 8,
+        "retained": 12,
+        "endpoint_rmse": 0.014255483136114142
+      },
+      "trace": {
+        "correct": 11,
+        "retained": 12,
+        "endpoint_rmse": 0.008908613050268915
+      }
+    },
+    "15": {
+      "endpoint": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.014033718215628757
+      }
+    },
+    "18": {
+      "endpoint": {
+        "correct": 8,
+        "retained": 12,
+        "endpoint_rmse": 0.015384990576727523
+      }
+    },
+    "21": {
+      "endpoint": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.011950290703680972
+      }
+    },
+    "24": {
+      "endpoint": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.01146672537310131
+      }
+    }
+  },
+  "by_sensor_readings": {
+    "3": {
+      "endpoint": {
+        "correct": 3,
+        "retained": 6,
+        "endpoint_rmse": 0.1896358226200411
+      }
+    },
+    "6": {
+      "endpoint": {
+        "correct": 6,
+        "retained": 12,
+        "endpoint_rmse": 0.03469612335851629
+      },
+      "trace": {
+        "correct": 2,
+        "retained": 12,
+        "endpoint_rmse": 0.055982037280982576
+      }
+    },
+    "9": {
+      "endpoint": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.017921185501722
+      }
+    },
+    "12": {
+      "endpoint": {
+        "correct": 8,
+        "retained": 12,
+        "endpoint_rmse": 0.014255483136114142
+      },
+      "trace": {
+        "correct": 5,
+        "retained": 12,
+        "endpoint_rmse": 0.041632899587871065
+      }
+    },
+    "15": {
+      "endpoint": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.014033718215628757
+      }
+    },
+    "18": {
+      "endpoint": {
+        "correct": 8,
+        "retained": 12,
+        "endpoint_rmse": 0.015384990576727523
+      },
+      "trace": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.016004573196418327
+      }
+    },
+    "21": {
+      "endpoint": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.011950290703680972
+      }
+    },
+    "24": {
+      "endpoint": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.01146672537310131
+      },
+      "trace": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.011943311242113244
+      }
+    },
+    "30": {
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.011188396985044662
+      }
+    },
+    "36": {
+      "trace": {
+        "correct": 11,
+        "retained": 12,
+        "endpoint_rmse": 0.010194889466465356
+      }
+    },
+    "42": {
+      "trace": {
+        "correct": 9,
+        "retained": 12,
+        "endpoint_rmse": 0.01117820316221236
+      }
+    },
+    "48": {
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.011141824077138436
+      }
+    },
+    "54": {
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.010285515341572292
+      }
+    },
+    "60": {
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.008520520017861471
+      }
+    },
+    "66": {
+      "trace": {
+        "correct": 10,
+        "retained": 12,
+        "endpoint_rmse": 0.00900653624280115
+      }
+    },
+    "72": {
+      "trace": {
+        "correct": 11,
+        "retained": 12,
+        "endpoint_rmse": 0.008908613050268915
+      }
+    }
+  }
+}

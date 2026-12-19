@@ -1,0 +1,54 @@
+{
+  "seed": 20261220,
+  "known_hypotheses": 42,
+  "generated_hypotheses": 504,
+  "calibration_worlds": 32,
+  "threshold": 13.7162,
+  "budget": 8,
+  "known": {
+    "fixed": {
+      "worlds": 24,
+      "correct": 22,
+      "predicts_new": 0,
+      "triggered": 0,
+      "mean_rmse": 0.029380099207237664
+    },
+    "always_expanded": {
+      "worlds": 24,
+      "correct": 23,
+      "predicts_new": 0,
+      "triggered": 0,
+      "mean_rmse": 0.02136068505576798
+    },
+    "adaptive_expansion": {
+      "worlds": 24,
+      "correct": 22,
+      "predicts_new": 0,
+      "triggered": 0,
+      "mean_rmse": 0.029380099207237664
+    }
+  },
+  "new": {
+    "fixed": {
+      "worlds": 24,
+      "correct": 0,
+      "predicts_new": 0,
+      "triggered": 0,
+      "mean_rmse": 0.590935867425534
+    },
+    "always_expanded": {
+      "worlds": 24,
+      "correct": 22,
+      "predicts_new": 24,
+      "triggered": 0,
+      "mean_rmse": 0.017621785415278052
+    },
+    "adaptive_expansion": {
+      "worlds": 24,
+      "correct": 21,
+      "predicts_new": 24,
+      "triggered": 24,
+      "mean_rmse": 0.035325453910361924
+    }
+  }
+}

@@ -1,0 +1,97 @@
+world,group,policy,target,recovered,correct,state_rmse,endpoint_rmse
+0,shallow,shallow_active,"(('sin', 'u'), 0.35)","(('sin', 'u'), 0.35)",True,0.0,0.0
+0,shallow,composed_random,"(('sin', 'u'), 0.35)","(('sin', 'u'), 0.35)",True,0.0,0.0
+0,shallow,composed_endpoint,"(('sin', 'u'), 0.35)","(('sin', 'u'), 0.35)",True,0.0,0.0
+0,shallow,composed_state,"(('sin', 'u'), 0.35)","(('sin', ('sin', 'u')), 0.35)",False,0.03566642310871097,0.02284429971607296
+1,shallow,shallow_active,"('x', 0.35)","('x', 0.35)",True,0.0,0.0
+1,shallow,composed_random,"('x', 0.35)","('x', 0.35)",True,0.0,0.0
+1,shallow,composed_endpoint,"('x', 0.35)","('x', 0.35)",True,0.0,0.0
+1,shallow,composed_state,"('x', 0.35)","('x', 0.35)",True,0.0,0.0
+2,shallow,shallow_active,"(('tanh', 'x'), -0.35)","(('tanh', 'x'), -0.35)",True,0.0,0.0
+2,shallow,composed_random,"(('tanh', 'x'), -0.35)","(('+', 'x', ('*', 'x', 'x')), -0.35)",False,0.5908036005954139,0.13768815349648517
+2,shallow,composed_endpoint,"(('tanh', 'x'), -0.35)","(('tanh', ('tanh', ('+', 'x', 'x'))), -0.35)",False,0.04972334265924769,0.04984390209012319
+2,shallow,composed_state,"(('tanh', 'x'), -0.35)","(('sin', ('tanh', 'x')), -0.35)",False,0.029033294961347815,0.011279935703838449
+3,shallow,shallow_active,"(('+', 'u', 'x'), -0.35)","(('+', 'u', 'x'), -0.35)",True,0.0,0.0
+3,shallow,composed_random,"(('+', 'u', 'x'), -0.35)","(('+', 'u', 'x'), -0.35)",True,0.0,0.0
+3,shallow,composed_endpoint,"(('+', 'u', 'x'), -0.35)","(('+', 'u', 'x'), -0.35)",True,0.0,0.0
+3,shallow,composed_state,"(('+', 'u', 'x'), -0.35)","(('+', 'u', 'x'), -0.35)",True,0.0,0.0
+4,shallow,shallow_active,"(('sin', 'h'), -0.35)","(('sin', 'h'), -0.35)",True,0.0,0.0
+4,shallow,composed_random,"(('sin', 'h'), -0.35)","(('sin', 'h'), -0.35)",True,0.0,0.0
+4,shallow,composed_endpoint,"(('sin', 'h'), -0.35)","(('tanh', 'h'), -0.35)",False,0.025193256743310855,0.02290641061298731
+4,shallow,composed_state,"(('sin', 'h'), -0.35)","(('sin', 'h'), -0.35)",True,0.0,0.0
+5,shallow,shallow_active,"(('+', 'h', 'u'), -0.35)","(('+', 'h', 'u'), -0.35)",True,0.0,0.0
+5,shallow,composed_random,"(('+', 'h', 'u'), -0.35)","(('+', 'h', 'u'), -0.35)",True,0.0,0.0
+5,shallow,composed_endpoint,"(('+', 'h', 'u'), -0.35)","(('+', 'h', 'u'), -0.35)",True,0.0,0.0
+5,shallow,composed_state,"(('+', 'h', 'u'), -0.35)","(('+', 'h', 'u'), -0.35)",True,0.0,0.0
+6,shallow,shallow_active,"(('tanh', 'u'), 0.35)","(('tanh', 'u'), 0.35)",True,0.0,0.0
+6,shallow,composed_random,"(('tanh', 'u'), 0.35)","(('tanh', ('tanh', ('tanh', ('tanh', 'u')))), 0.35)",False,0.08761988214794797,0.05995193509315211
+6,shallow,composed_endpoint,"(('tanh', 'u'), 0.35)","(('tanh', 'u'), 0.35)",True,0.0,0.0
+6,shallow,composed_state,"(('tanh', 'u'), 0.35)","(('tanh', 'u'), 0.35)",True,0.0,0.0
+7,shallow,shallow_active,"(('tanh', 'h'), 0.35)","(('sin', 'h'), 0.35)",False,0.025193256743310844,0.022906410612987375
+7,shallow,composed_random,"(('tanh', 'h'), 0.35)","(('sin', ('tanh', 'h')), 0.35)",False,0.029188282501127538,0.022094008146930976
+7,shallow,composed_endpoint,"(('tanh', 'h'), 0.35)","(('tanh', 'h'), 0.35)",True,0.0,0.0
+7,shallow,composed_state,"(('tanh', 'h'), 0.35)","(('tanh', 'h'), 0.35)",True,0.0,0.0
+8,shallow,shallow_active,"(('*', 'h', 'x'), -0.35)","(('*', 'h', 'x'), -0.35)",True,0.0,0.0
+8,shallow,composed_random,"(('*', 'h', 'x'), -0.35)","(('*', 'h', 'x'), -0.35)",True,0.0,0.0
+8,shallow,composed_endpoint,"(('*', 'h', 'x'), -0.35)","(('*', 'h', 'x'), -0.35)",True,0.0,0.0
+8,shallow,composed_state,"(('*', 'h', 'x'), -0.35)","(('*', 'h', 'x'), -0.35)",True,0.0,0.0
+9,shallow,shallow_active,"(('+', 'h', 'x'), -0.35)","(('+', 'h', 'x'), -0.35)",True,0.0,0.0
+9,shallow,composed_random,"(('+', 'h', 'x'), -0.35)","(('+', 'h', 'x'), -0.35)",True,0.0,0.0
+9,shallow,composed_endpoint,"(('+', 'h', 'x'), -0.35)","(('+', 'h', 'x'), -0.35)",True,0.0,0.0
+9,shallow,composed_state,"(('+', 'h', 'x'), -0.35)","(('+', 'h', 'x'), -0.35)",True,0.0,0.0
+10,shallow,shallow_active,"(('+', 'h', 'h'), 0.35)","(('+', 'h', 'h'), 0.35)",True,0.0,0.0
+10,shallow,composed_random,"(('+', 'h', 'h'), 0.35)","(('+', 'h', 'h'), 0.35)",True,0.0,0.0
+10,shallow,composed_endpoint,"(('+', 'h', 'h'), 0.35)","(('+', 'h', 'h'), 0.35)",True,0.0,0.0
+10,shallow,composed_state,"(('+', 'h', 'h'), 0.35)","(('+', 'h', 'h'), 0.35)",True,0.0,0.0
+11,shallow,shallow_active,"(('+', 'u', 'u'), 0.35)","(('+', 'u', 'u'), 0.35)",True,0.0,0.0
+11,shallow,composed_random,"(('+', 'u', 'u'), 0.35)","(('+', 'u', 'u'), 0.35)",True,0.0,0.0
+11,shallow,composed_endpoint,"(('+', 'u', 'u'), 0.35)","(('+', 'u', 'u'), 0.35)",True,0.0,0.0
+11,shallow,composed_state,"(('+', 'u', 'u'), 0.35)","(('+', 'u', 'u'), 0.35)",True,0.0,0.0
+12,composed,shallow_active,"(('tanh', ('tanh', ('*', 'u', 'u'))), -0.35)","(('tanh', 'x'), 0.35)",False,0.32667960156975984,0.32861135094491817
+12,composed,composed_random,"(('tanh', ('tanh', ('*', 'u', 'u'))), -0.35)","(('sin', ('*', 'u', 'u')), -0.35)",False,0.08631405257229995,0.05916643884844143
+12,composed,composed_endpoint,"(('tanh', ('tanh', ('*', 'u', 'u'))), -0.35)","(('*', ('tanh', 'u'), ('tanh', 'u')), -0.35)",False,0.022017265380644174,0.022760935542483082
+12,composed,composed_state,"(('tanh', ('tanh', ('*', 'u', 'u'))), -0.35)","(('tanh', ('*', 'u', ('sin', 'u'))), -0.35)",False,0.032014749054180495,0.014537180349218387
+13,composed,shallow_active,"(('tanh', ('tanh', ('+', 'h', 'u'))), -0.35)","(('tanh', 'u'), -0.35)",False,0.18554834882806018,0.17707571791266238
+13,composed,composed_random,"(('tanh', ('tanh', ('+', 'h', 'u'))), -0.35)","(('tanh', ('tanh', ('+', 'h', 'u'))), -0.35)",True,0.0,0.0
+13,composed,composed_endpoint,"(('tanh', ('tanh', ('+', 'h', 'u'))), -0.35)","(('sin', ('+', 'u', ('sin', 'h'))), -0.35)",False,0.06566374722741018,0.06889242723528125
+13,composed,composed_state,"(('tanh', ('tanh', ('+', 'h', 'u'))), -0.35)","(('tanh', ('tanh', ('+', 'h', 'u'))), -0.35)",True,0.0,0.0
+14,composed,shallow_active,"(('tanh', ('+', 'h', 'x')), -0.35)","(('tanh', 'h'), -0.35)",False,0.22829663728791988,0.08667191371342901
+14,composed,composed_random,"(('tanh', ('+', 'h', 'x')), -0.35)","(('tanh', ('+', 'x', ('tanh', 'h'))), -0.35)",False,0.06705039325442634,0.025517040824397565
+14,composed,composed_endpoint,"(('tanh', ('+', 'h', 'x')), -0.35)","(('sin', ('+', 'h', 'x')), -0.35)",False,0.09917226526816711,0.022961384403343926
+14,composed,composed_state,"(('tanh', ('+', 'h', 'x')), -0.35)","(('sin', ('tanh', ('+', 'h', 'x'))), -0.35)",False,0.03393090769654576,0.02772173194823093
+15,composed,shallow_active,"(('sin', ('tanh', ('+', 'h', 'h'))), -0.35)","(('tanh', 'h'), -0.35)",False,0.039789101555264585,0.06046673548901444
+15,composed,composed_random,"(('sin', ('tanh', ('+', 'h', 'h'))), -0.35)","(('tanh', ('+', 'h', ('sin', 'h'))), -0.35)",False,0.04151988160272609,0.0402928733314476
+15,composed,composed_endpoint,"(('sin', ('tanh', ('+', 'h', 'h'))), -0.35)","(('sin', ('tanh', ('+', 'h', 'h'))), -0.35)",True,0.0,0.0
+15,composed,composed_state,"(('sin', ('tanh', ('+', 'h', 'h'))), -0.35)","(('tanh', ('tanh', ('+', 'h', 'h'))), -0.35)",False,0.02351119166229168,0.0245429086163894
+16,composed,shallow_active,"(('tanh', ('sin', ('*', 'u', 'x'))), 0.35)","(('tanh', 'x'), 0.35)",False,0.3478766026168219,0.3013023662881806
+16,composed,composed_random,"(('tanh', ('sin', ('*', 'u', 'x'))), 0.35)","(('*', ('tanh', 'u'), ('tanh', 'x')), 0.35)",False,0.04406878217016882,0.02568928123624347
+16,composed,composed_endpoint,"(('tanh', ('sin', ('*', 'u', 'x'))), 0.35)","(('sin', ('*', 'x', ('sin', 'u'))), 0.35)",False,0.057528573893840175,0.010152348396648974
+16,composed,composed_state,"(('tanh', ('sin', ('*', 'u', 'x'))), 0.35)","(('tanh', ('sin', ('*', 'u', 'x'))), 0.35)",True,0.0,0.0
+17,composed,shallow_active,"(('tanh', ('*', 'h', 'u')), 0.35)","(('tanh', 'u'), -0.35)",False,0.3227593146974831,0.25421529252914077
+17,composed,composed_random,"(('tanh', ('*', 'h', 'u')), 0.35)","(('tanh', ('*', 'h', ('sin', 'u'))), 0.35)",False,0.03315955892381905,0.013766238888955657
+17,composed,composed_endpoint,"(('tanh', ('*', 'h', 'u')), 0.35)","(('tanh', ('*', 'h', ('tanh', 'u'))), 0.35)",False,0.04069665239668456,0.021546775133348916
+17,composed,composed_state,"(('tanh', ('*', 'h', 'u')), 0.35)","(('*', 'h', ('tanh', ('tanh', 'u'))), 0.35)",False,0.043196872034441246,0.026027621383208587
+18,composed,shallow_active,"(('tanh', ('sin', ('*', 'h', 'h'))), -0.35)","(('tanh', 'h'), 0.35)",False,0.3061432939010549,0.3047390572768516
+18,composed,composed_random,"(('tanh', ('sin', ('*', 'h', 'h'))), -0.35)","(('tanh', ('tanh', ('sin', ('tanh', 'x')))), -0.35)",False,0.24371769899329426,0.30389215560006033
+18,composed,composed_endpoint,"(('tanh', ('sin', ('*', 'h', 'h'))), -0.35)","(('tanh', ('sin', ('*', 'h', 'h'))), -0.35)",True,0.0,0.0
+18,composed,composed_state,"(('tanh', ('sin', ('*', 'h', 'h'))), -0.35)","(('tanh', ('tanh', ('*', 'h', 'h'))), -0.35)",False,0.04845570160094583,0.009960388593681646
+19,composed,shallow_active,"(('tanh', ('tanh', ('+', 'u', 'u'))), -0.35)","(('tanh', 'u'), -0.35)",False,0.04439152911931509,0.05239762382678651
+19,composed,composed_random,"(('tanh', ('tanh', ('+', 'u', 'u'))), -0.35)","(('sin', ('+', 'u', ('tanh', 'u'))), -0.35)",False,0.0689364639916083,0.06872999237499791
+19,composed,composed_endpoint,"(('tanh', ('tanh', ('+', 'u', 'u'))), -0.35)","(('sin', ('sin', ('+', 'u', 'u'))), -0.35)",False,0.15592559344811838,0.03269771747726685
+19,composed,composed_state,"(('tanh', ('tanh', ('+', 'u', 'u'))), -0.35)","(('tanh', ('tanh', ('+', 'u', 'u'))), -0.35)",True,0.0,0.0
+20,composed,shallow_active,"(('sin', ('sin', ('*', 'u', 'x'))), 0.35)","(('tanh', 'h'), 0.35)",False,0.2616811278723646,0.29233358510027213
+20,composed,composed_random,"(('sin', ('sin', ('*', 'u', 'x'))), 0.35)","(('*', ('tanh', 'u'), ('tanh', 'x')), 0.35)",False,0.05017809736583304,0.03093750041420443
+20,composed,composed_endpoint,"(('sin', ('sin', ('*', 'u', 'x'))), 0.35)","(('*', 'u', ('tanh', ('sin', 'x'))), 0.35)",False,0.07639537470513177,0.023047915141216395
+20,composed,composed_state,"(('sin', ('sin', ('*', 'u', 'x'))), 0.35)","(('sin', ('sin', ('*', 'u', 'x'))), 0.35)",True,0.0,0.0
+21,composed,shallow_active,"(('tanh', ('+', 'u', 'x')), 0.35)","(('+', 'u', 'x'), 0.35)",False,0.317600907947942,0.27747329111276436
+21,composed,composed_random,"(('tanh', ('+', 'u', 'x')), 0.35)","(('sin', ('+', 'x', ('tanh', 'h'))), 0.35)",False,0.2398171804477439,0.25212250407247433
+21,composed,composed_endpoint,"(('tanh', ('+', 'u', 'x')), 0.35)","(('tanh', ('+', 'x', ('sin', 'u'))), 0.35)",False,0.0626173043725382,0.02925689673111558
+21,composed,composed_state,"(('tanh', ('+', 'u', 'x')), 0.35)","(('tanh', ('+', 'u', 'x')), 0.35)",True,0.0,0.0
+22,composed,shallow_active,"(('sin', ('sin', ('+', 'u', 'u'))), 0.35)","(('tanh', 'u'), 0.35)",False,0.1902760107688873,0.08271743447038228
+22,composed,composed_random,"(('sin', ('sin', ('+', 'u', 'u'))), 0.35)","(('sin', ('+', 'h', 'h')), -0.35)",False,0.26118850346955785,0.4655006002982438
+22,composed,composed_endpoint,"(('sin', ('sin', ('+', 'u', 'u'))), 0.35)","(('tanh', 'u'), 0.35)",False,0.1902760107688873,0.08271743447038228
+22,composed,composed_state,"(('sin', ('sin', ('+', 'u', 'u'))), 0.35)","(('tanh', ('sin', ('+', 'u', 'u'))), 0.35)",False,0.016875163305544144,0.02119842414799326
+23,composed,shallow_active,"(('sin', ('sin', ('*', 'h', 'h'))), 0.35)","(('tanh', 'u'), 0.35)",False,0.36207254386110727,0.3328067045307409
+23,composed,composed_random,"(('sin', ('sin', ('*', 'h', 'h'))), 0.35)","(('tanh', ('*', 'h', ('tanh', 'h'))), 0.35)",False,0.06794621343143585,0.026546298796710402
+23,composed,composed_endpoint,"(('sin', ('sin', ('*', 'h', 'h'))), 0.35)","(('tanh', ('tanh', ('*', 'h', 'h'))), 0.35)",False,0.05093392951218186,0.024804487233180145
+23,composed,composed_state,"(('sin', ('sin', ('*', 'h', 'h'))), 0.35)","(('tanh', ('sin', ('*', 'h', 'h'))), 0.35)",False,0.0168865778253802,0.016416683747461382

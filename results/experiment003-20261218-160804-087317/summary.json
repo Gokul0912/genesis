@@ -1,0 +1,81 @@
+{
+  "seed": 4905,
+  "source_candidates": 21406,
+  "source_seconds": 0.12666260002879426,
+  "polynomial_setup_seconds": 0.0073649000260047615,
+  "concepts": [
+    "('*', ('+', 'x', 'y'), ('+', 'x', 'y'))",
+    "('+', 'x', 'y')",
+    "('*', 'x', 'y')",
+    "('+', ('*', 'x', 'y'), 2)"
+  ],
+  "all": {
+    "enumeration": {
+      "exact": 17,
+      "worlds": 24,
+      "heldout_exact": 17,
+      "seconds": 1.7235474000917748,
+      "candidates": 445304
+    },
+    "genesis": {
+      "exact": 16,
+      "worlds": 24,
+      "heldout_exact": 16,
+      "seconds": 2.206066500279121,
+      "candidates": 488345
+    },
+    "polynomial_factor": {
+      "exact": 24,
+      "worlds": 24,
+      "heldout_exact": 24,
+      "seconds": 0.05076359992381185,
+      "candidates": null
+    }
+  },
+  "related": {
+    "enumeration": {
+      "exact": 5,
+      "worlds": 12,
+      "heldout_exact": 5,
+      "seconds": 1.6160964001901448,
+      "candidates": 415755
+    },
+    "genesis": {
+      "exact": 5,
+      "worlds": 12,
+      "heldout_exact": 5,
+      "seconds": 1.6401901001227088,
+      "candidates": 360432
+    },
+    "polynomial_factor": {
+      "exact": 12,
+      "worlds": 12,
+      "heldout_exact": 12,
+      "seconds": 0.03243979992112145,
+      "candidates": null
+    }
+  },
+  "primitive_random": {
+    "enumeration": {
+      "exact": 12,
+      "worlds": 12,
+      "heldout_exact": 12,
+      "seconds": 0.10745099990162998,
+      "candidates": 29549
+    },
+    "genesis": {
+      "exact": 11,
+      "worlds": 12,
+      "heldout_exact": 11,
+      "seconds": 0.5658764001564123,
+      "candidates": 127913
+    },
+    "polynomial_factor": {
+      "exact": 12,
+      "worlds": 12,
+      "heldout_exact": 12,
+      "seconds": 0.018323800002690405,
+      "candidates": null
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source": "experiment022-20261218-183350-270527",
+  "replay": "sparse-replay-20261218-183632-022425",
+  "verified_replay_rows": 132,
+  "new_information": 0,
+  "worlds": 12,
+  "quadrature_points": 1271,
+  "methods": {
+    "profile": {
+      "correct": 10,
+      "retained": 12,
+      "plausible_retained": 11,
+      "mean_plausible": 2.1666666666666665,
+      "endpoint_rmse": 0.011739209245604273
+    },
+    "marginal_evidence": {
+      "correct": 10,
+      "retained": 12,
+      "plausible_retained": 11,
+      "mean_plausible": 2.4166666666666665,
+      "endpoint_rmse": 0.011739209245604273
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "seed": 20270104,
+  "worlds": 12,
+  "fixed_timing": [
+    4,
+    6
+  ],
+  "structures": 904,
+  "by_runs": {
+    "2": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 11,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.05725414737753797
+      }
+    },
+    "3": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.037392539364531324
+      }
+    },
+    "4": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.03852540206805977
+      }
+    },
+    "5": {
+      "fixed_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.021115699449339734
+      }
+    },
+    "6": {
+      "fixed_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.017917918472728875
+      }
+    },
+    "7": {
+      "fixed_sparse": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.02007213365190946
+      }
+    },
+    "8": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.01656920051108287
+      }
+    },
+    "9": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.015571149306581968
+      }
+    },
+    "10": {
+      "fixed_sparse": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.014015924609051293
+      }
+    },
+    "11": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.013340828165888058
+      }
+    },
+    "12": {
+      "fixed_sparse": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.011739209245604273
+      }
+    }
+  },
+  "by_sensor_readings": {
+    "4": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 11,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.05725414737753797
+      }
+    },
+    "6": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.037392539364531324
+      }
+    },
+    "8": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.03852540206805977
+      }
+    },
+    "10": {
+      "fixed_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.021115699449339734
+      }
+    },
+    "12": {
+      "fixed_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.017917918472728875
+      }
+    },
+    "14": {
+      "fixed_sparse": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.02007213365190946
+      }
+    },
+    "16": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.01656920051108287
+      }
+    },
+    "18": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.015571149306581968
+      }
+    },
+    "20": {
+      "fixed_sparse": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.014015924609051293
+      }
+    },
+    "22": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.013340828165888058
+      }
+    },
+    "24": {
+      "fixed_sparse": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.011739209245604273
+      }
+    }
+  }
+}

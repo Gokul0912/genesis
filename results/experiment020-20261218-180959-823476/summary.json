@@ -1,0 +1,114 @@
+{
+  "seed": 20270102,
+  "worlds": 12,
+  "budget": 24,
+  "structures": 904,
+  "parameter_grid": 63,
+  "design_menu": 256,
+  "by_measurements": {
+    "6": {
+      "parameter_information": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 7.5,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.03137466872200372
+      },
+      "profile_batch": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 7.5,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.03137466872200372
+      },
+      "multi_profile": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 7.5,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.03137466872200372
+      }
+    },
+    "12": {
+      "parameter_information": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 3.0,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.018225202600730735
+      },
+      "profile_batch": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 2.75,
+        "mean_batch_measurements": 2.4166666666666665,
+        "endpoint_rmse": 0.019735886167409324
+      },
+      "multi_profile": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 11,
+        "mean_plausible": 3.25,
+        "mean_batch_measurements": 6.0,
+        "endpoint_rmse": 0.017887788606497885
+      }
+    },
+    "18": {
+      "parameter_information": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 2.0,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.01174975513459635
+      },
+      "profile_batch": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 2.0,
+        "mean_batch_measurements": 5.75,
+        "endpoint_rmse": 0.015519510449854617
+      },
+      "multi_profile": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 11,
+        "mean_plausible": 2.3333333333333335,
+        "mean_batch_measurements": 11.333333333333334,
+        "endpoint_rmse": 0.01997880643204731
+      }
+    },
+    "24": {
+      "parameter_information": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 1.75,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.010536999893103945
+      },
+      "profile_batch": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 1.6666666666666667,
+        "mean_batch_measurements": 8.5,
+        "endpoint_rmse": 0.013889819170167989
+      },
+      "multi_profile": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 1.9166666666666667,
+        "mean_batch_measurements": 16.0,
+        "endpoint_rmse": 0.016699911694806693
+      }
+    }
+  }
+}

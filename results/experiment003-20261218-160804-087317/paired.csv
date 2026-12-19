@@ -1,0 +1,73 @@
+world,group,method,target,recovered,candidates,seconds,exact,heldout_exact
+0,related,enumeration,x*y + 1,"('+', ('*', 'x', 'y'), 1)",134,0.0008610000368207693,True,True
+0,related,genesis,x*y + 1,"('+', ('*', 'x', 'y'), 1)",60,0.000741700001526624,True,True
+0,related,polynomial_factor,x*y + 1,x*y + 1,,0.0032918000360950828,True,True
+1,related,enumeration,4*x**2*y + 4*x,"('*', 'x', ('*', ('+', ('*', 'x', ('+', 'y', 'y')), 2), 2))",12005,0.042804400029126555,True,True
+1,related,genesis,4*x**2*y + 4*x,"('*', 'x', ('*', ('+', ('*', 'x', 'y'), ('+', ('*', 'x', 'y'), 2)), 2))",1977,0.007098499976564199,True,True
+1,related,polynomial_factor,4*x**2*y + 4*x,4*x*(x*y + 1),,0.00227280001854524,True,True
+2,related,enumeration,-x**3 - 2*x**2*y - 2*x**2 - x*y**2 - 4*x*y - 2*y**2,None,50000,0.196907400037162,False,False
+2,related,genesis,-x**3 - 2*x**2*y - 2*x**2 - x*y**2 - 4*x*y - 2*y**2,"('*', ('*', ('*', ('+', 'x', 'y'), ('+', 'x', 'y')), ('+', 'x', 2)), -1)",6811,0.030610800022259355,True,True
+2,related,polynomial_factor,-x**3 - 2*x**2*y - 2*x**2 - x*y**2 - 4*x*y - 2*y**2,-(x + 2)*(x + y)**2,,0.0037879999727010727,True,True
+3,related,enumeration,x*y - y**2 - 2*y + 1,"('+', ('*', 'y', ('+', 'x', ('*', ('+', 'y', 2), -1))), 1)",19750,0.07355760002974421,True,True
+3,related,genesis,x*y - y**2 - 2*y + 1,None,50000,0.22236379998503253,False,False
+3,related,polynomial_factor,x*y - y**2 - 2*y + 1,x*y - y**2 - 2*y + 1,,0.0018814999493770301,True,True
+4,related,enumeration,x**2 + 2*x*y + y**2 - 2,"('+', ('+', ('*', ('+', 'x', 'y'), ('+', 'x', 'y')), -1), -1)",31750,0.13089990004664287,True,True
+4,related,genesis,x**2 + 2*x*y + y**2 - 2,"('+', ('+', ('*', ('+', 'x', 'y'), ('+', 'x', 'y')), -1), -1)",778,0.003085800039116293,True,True
+4,related,polynomial_factor,x**2 + 2*x*y + y**2 - 2,x**2 + 2*x*y + y**2 - 2,,0.002360299986321479,True,True
+5,related,enumeration,2*x**2*y + x**2 + 4*x*y + y**2 - 4*y,None,50000,0.21843170002102852,False,False
+5,related,genesis,2*x**2*y + x**2 + 4*x*y + y**2 - 4*y,None,50000,0.2274380000308156,False,False
+5,related,polynomial_factor,2*x**2*y + x**2 + 4*x*y + y**2 - 4*y,2*x**2*y + x**2 + 4*x*y + y**2 - 4*y,,0.003028700011782348,True,True
+6,related,enumeration,x*y + x + y - 1,"('+', 'x', ('+', 'y', ('+', ('*', 'x', 'y'), -1)))",2116,0.008222699980251491,True,True
+6,related,genesis,x*y + x + y - 1,"('+', ('+', ('*', 'x', 'y'), ('+', 'x', 'y')), -1)",806,0.003844899998512119,True,True
+6,related,polynomial_factor,x*y + x + y - 1,x*y + x + y - 1,,0.002015699981711805,True,True
+7,related,enumeration,x**2 + x*y + 2*y**2 + 2*y,None,50000,0.19371530000353232,False,False
+7,related,genesis,x**2 + x*y + 2*y**2 + 2*y,None,50000,0.2337297000340186,False,False
+7,related,polynomial_factor,x**2 + x*y + 2*y**2 + 2*y,x**2 + x*y + 2*y**2 + 2*y,,0.0025798999704420567,True,True
+8,related,enumeration,x**2 + 2*x*y - 2*x + y**2 - 2,None,50000,0.19681839999975637,False,False
+8,related,genesis,x**2 + 2*x*y - 2*x + y**2 - 2,None,50000,0.22998539998661727,False,False
+8,related,polynomial_factor,x**2 + 2*x*y - 2*x + y**2 - 2,x**2 + 2*x*y - 2*x + y**2 - 2,,0.0023535999935120344,True,True
+9,related,enumeration,x*y + 2*x + 4*y**2 + 5,None,50000,0.19613050000043586,False,False
+9,related,genesis,x*y + 2*x + 4*y**2 + 5,None,50000,0.22373580001294613,False,False
+9,related,polynomial_factor,x*y + 2*x + 4*y**2 + 5,x*y + 2*x + 4*y**2 + 5,,0.002238199987914413,True,True
+10,related,enumeration,x**2*y**2 + 3*x**2 + 2*x*y**3 + 6*x*y + y**4 + 3*y**2,None,50000,0.17903359996853396,False,False
+10,related,genesis,x**2*y**2 + 3*x**2 + 2*x*y**3 + 6*x*y + y**4 + 3*y**2,None,50000,0.23798450001049787,False,False
+10,related,polynomial_factor,x**2*y**2 + 3*x**2 + 2*x*y**3 + 6*x*y + y**4 + 3*y**2,(x + y)**2*(y**2 + 3),,0.004144700011238456,True,True
+11,related,enumeration,7*x*y + y + 1,None,50000,0.17871390003710985,False,False
+11,related,genesis,7*x*y + y + 1,None,50000,0.21957120002480224,False,False
+11,related,polynomial_factor,7*x*y + y + 1,7*x*y + y + 1,,0.0024846000014804304,True,True
+12,primitive_random,enumeration,2*x + 2*y + 3,"('+', ('*', ('+', 'x', ('+', 'y', 1)), 2), 1)",3912,0.012633999984245747,True,True
+12,primitive_random,genesis,2*x + 2*y + 3,"('+', ('*', ('+', ('+', 'x', 'y'), 1), 2), 1)",4232,0.01954539999132976,True,True
+12,primitive_random,polynomial_factor,2*x + 2*y + 3,2*x + 2*y + 3,,0.00177060003625229,True,True
+13,primitive_random,enumeration,2*y + 5,"('+', ('*', ('+', 'y', 2), 2), 1)",680,0.00228159996913746,True,True
+13,primitive_random,genesis,2*y + 5,"('+', ('*', ('+', 'y', 2), 2), 1)",4206,0.016468800022266805,True,True
+13,primitive_random,polynomial_factor,2*y + 5,2*y + 5,,0.0015270999865606427,True,True
+14,primitive_random,enumeration,-y,"('*', 'y', -1)",25,0.0005704999784938991,True,True
+14,primitive_random,genesis,-y,"('*', 'y', -1)",37,0.00032490002922713757,True,True
+14,primitive_random,polynomial_factor,-y,-y,,0.0009267000132240355,True,True
+15,primitive_random,enumeration,2*y - 2,"('*', ('+', 'y', -1), 2)",189,0.0008303999784402549,True,True
+15,primitive_random,genesis,2*y - 2,"('*', ('+', 'y', -1), 2)",599,0.0020705999922938645,True,True
+15,primitive_random,polynomial_factor,2*y - 2,2*(y - 1),,0.0012709000147879124,True,True
+16,primitive_random,enumeration,-3*x*y + x,"('+', 'x', ('*', 'x', ('*', 'y', ('*', ('+', 1, 2), -1))))",9452,0.03461309999693185,True,True
+16,primitive_random,genesis,-3*x*y + x,"('+', 'x', ('*', ('*', ('*', 'x', 'y'), ('+', 1, 2)), -1))",27482,0.1184610000345856,True,True
+16,primitive_random,polynomial_factor,-3*x*y + x,-x*(3*y - 1),,0.0021933999960310757,True,True
+17,primitive_random,enumeration,2*y + 2,"('+', 'y', ('+', 'y', 2))",114,0.0010925999958999455,True,True
+17,primitive_random,genesis,2*y + 2,"('+', 'y', ('+', 'y', 2))",336,0.0017219000146724284,True,True
+17,primitive_random,polynomial_factor,2*y + 2,2*(y + 1),,0.0011044000275433064,True,True
+18,primitive_random,enumeration,4*x + 4,"('*', ('+', 'x', ('+', 'x', 2)), 2)",729,0.00255869998363778,True,True
+18,primitive_random,genesis,4*x + 4,"('*', ('+', 'x', ('+', 'x', 2)), 2)",4875,0.020091000013053417,True,True
+18,primitive_random,polynomial_factor,4*x + 4,4*(x + 1),,0.0013806999777443707,True,True
+19,primitive_random,enumeration,x**2 + 2*x + 1,"('+', ('*', 'x', ('+', 'x', 2)), 1)",572,0.00209939997876063,True,True
+19,primitive_random,genesis,x**2 + 2*x + 1,"('+', ('*', 'x', ('+', 'x', 2)), 1)",3702,0.013767500000540167,True,True
+19,primitive_random,polynomial_factor,x**2 + 2*x + 1,(x + 1)**2,,0.0016216000076383352,True,True
+20,primitive_random,enumeration,x,x,1,0.00023800000781193376,True,True
+20,primitive_random,genesis,x,x,1,0.00021250004647299647,True,True
+20,primitive_random,polynomial_factor,x,x,,0.0008883999544195831,True,True
+21,primitive_random,enumeration,3*x*y - 3*x,"('*', 'x', ('*', ('+', 'y', -1), ('+', 1, 2)))",2509,0.010010500031057745,True,True
+21,primitive_random,genesis,3*x*y - 3*x,"('*', 'x', ('*', ('+', 'y', -1), ('+', 1, 2)))",32403,0.13819440000224859,True,True
+21,primitive_random,polynomial_factor,3*x*y - 3*x,3*x*(y - 1),,0.0016874999855645,True,True
+22,primitive_random,enumeration,x + 2*y,"('+', 'x', ('+', 'y', 'y'))",72,0.0010057000326924026,True,True
+22,primitive_random,genesis,x + 2*y,"('+', 'y', ('+', 'x', 'y'))",40,0.0010356000275351107,True,True
+22,primitive_random,polynomial_factor,x + 2*y,x + 2*y,,0.001528099994175136,True,True
+23,primitive_random,enumeration,x*y + x - y**2 + 1,"('+', 'x', ('+', ('*', 'y', ('+', 'x', ('*', 'y', -1))), 1))",11294,0.039516499964520335,True,True
+23,primitive_random,genesis,x*y + x - y**2 + 1,None,50000,0.2339827999821864,False,False
+23,primitive_random,polynomial_factor,x*y + x - y**2 + 1,(y + 1)*(x - y + 1),,0.002424400008749217,True,True

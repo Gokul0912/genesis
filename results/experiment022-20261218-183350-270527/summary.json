@@ -1,0 +1,483 @@
+{
+  "seed": 20270104,
+  "worlds": 12,
+  "fixed_timing": [
+    4,
+    6
+  ],
+  "structures": 904,
+  "by_runs": {
+    "1": {
+      "full_trace": {
+        "correct": 3,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.054909886215274144
+      }
+    },
+    "2": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 11,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.05725414737753797
+      },
+      "adaptive_sparse": {
+        "correct": 3,
+        "retained": 10,
+        "plausible_retained": 10,
+        "endpoint_rmse": 0.07559873169770374
+      },
+      "full_trace": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.0494334494798132
+      }
+    },
+    "3": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.037392539364531324
+      },
+      "adaptive_sparse": {
+        "correct": 4,
+        "retained": 11,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.042816777592141746
+      },
+      "full_trace": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.020776377070947188
+      }
+    },
+    "4": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.03852540206805977
+      },
+      "adaptive_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.03087072818035926
+      },
+      "full_trace": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.021506903939882856
+      }
+    },
+    "5": {
+      "fixed_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.021115699449339734
+      },
+      "adaptive_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.015760667519239643
+      },
+      "full_trace": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.01845123606196059
+      }
+    },
+    "6": {
+      "fixed_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.017917918472728875
+      },
+      "adaptive_sparse": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.016571012055220734
+      },
+      "full_trace": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.015620442536439877
+      }
+    },
+    "7": {
+      "fixed_sparse": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.02007213365190946
+      },
+      "adaptive_sparse": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.016695307022578713
+      },
+      "full_trace": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.01534622058753836
+      }
+    },
+    "8": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.01656920051108287
+      },
+      "adaptive_sparse": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.014743134887961145
+      },
+      "full_trace": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.011913757024718181
+      }
+    },
+    "9": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.015571149306581968
+      },
+      "adaptive_sparse": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.01169150720302417
+      },
+      "full_trace": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.011798660405944378
+      }
+    },
+    "10": {
+      "fixed_sparse": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.014015924609051293
+      },
+      "adaptive_sparse": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.011090336817920118
+      },
+      "full_trace": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.010267954025588399
+      }
+    },
+    "11": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.013340828165888058
+      },
+      "adaptive_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.01018279433849622
+      },
+      "full_trace": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.009410285697446783
+      }
+    },
+    "12": {
+      "fixed_sparse": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.011739209245604273
+      },
+      "adaptive_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.009403934442252104
+      },
+      "full_trace": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.011567743060546191
+      }
+    }
+  },
+  "by_sensor_readings": {
+    "4": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 11,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.05725414737753797
+      },
+      "adaptive_sparse": {
+        "correct": 3,
+        "retained": 10,
+        "plausible_retained": 10,
+        "endpoint_rmse": 0.07559873169770374
+      }
+    },
+    "6": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.037392539364531324
+      },
+      "adaptive_sparse": {
+        "correct": 4,
+        "retained": 11,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.042816777592141746
+      },
+      "full_trace": {
+        "correct": 3,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.054909886215274144
+      }
+    },
+    "8": {
+      "fixed_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.03852540206805977
+      },
+      "adaptive_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.03087072818035926
+      }
+    },
+    "10": {
+      "fixed_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.021115699449339734
+      },
+      "adaptive_sparse": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.015760667519239643
+      }
+    },
+    "12": {
+      "fixed_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.017917918472728875
+      },
+      "adaptive_sparse": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.016571012055220734
+      },
+      "full_trace": {
+        "correct": 5,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.0494334494798132
+      }
+    },
+    "14": {
+      "fixed_sparse": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.02007213365190946
+      },
+      "adaptive_sparse": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.016695307022578713
+      }
+    },
+    "16": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.01656920051108287
+      },
+      "adaptive_sparse": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.014743134887961145
+      }
+    },
+    "18": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.015571149306581968
+      },
+      "adaptive_sparse": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.01169150720302417
+      },
+      "full_trace": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.020776377070947188
+      }
+    },
+    "20": {
+      "fixed_sparse": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.014015924609051293
+      },
+      "adaptive_sparse": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.011090336817920118
+      }
+    },
+    "22": {
+      "fixed_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.013340828165888058
+      },
+      "adaptive_sparse": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.01018279433849622
+      }
+    },
+    "24": {
+      "fixed_sparse": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.011739209245604273
+      },
+      "adaptive_sparse": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "endpoint_rmse": 0.009403934442252104
+      },
+      "full_trace": {
+        "correct": 7,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.021506903939882856
+      }
+    },
+    "30": {
+      "full_trace": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.01845123606196059
+      }
+    },
+    "36": {
+      "full_trace": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.015620442536439877
+      }
+    },
+    "42": {
+      "full_trace": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.01534622058753836
+      }
+    },
+    "48": {
+      "full_trace": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.011913757024718181
+      }
+    },
+    "54": {
+      "full_trace": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.011798660405944378
+      }
+    },
+    "60": {
+      "full_trace": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.010267954025588399
+      }
+    },
+    "66": {
+      "full_trace": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.009410285697446783
+      }
+    },
+    "72": {
+      "full_trace": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "endpoint_rmse": 0.011567743060546191
+      }
+    }
+  }
+}

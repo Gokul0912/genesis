@@ -1,0 +1,118 @@
+{
+  "seed": 20270107,
+  "run_budget": 8,
+  "reading_budget": 32,
+  "previous_failure_audit": [
+    {
+      "world": "24",
+      "truth": "two_node_linear",
+      "original_status": "inconclusive",
+      "original_step": "8",
+      "original_prediction": "two_node_linear",
+      "original_score": 0.7735772695921271,
+      "final_prediction": "two_node_linear",
+      "final_score": 0.7735772695921271,
+      "final_correct": true
+    },
+    {
+      "world": "26",
+      "truth": "two_node_linear",
+      "original_status": "confirmed",
+      "original_step": "3",
+      "original_prediction": "single_radiation",
+      "original_score": 0.9999983038043456,
+      "final_prediction": "two_node_linear",
+      "final_score": 0.9953383705607296,
+      "final_correct": true
+    },
+    {
+      "world": "27",
+      "truth": "two_node_linear",
+      "original_status": "confirmed",
+      "original_step": "1",
+      "original_prediction": "two_node_radiation",
+      "original_score": 0.9895456822920666,
+      "final_prediction": "two_node_radiation",
+      "final_score": 0.5526153826106283,
+      "final_correct": false
+    },
+    {
+      "world": "30",
+      "truth": "two_node_linear",
+      "original_status": "inconclusive",
+      "original_step": "8",
+      "original_prediction": "two_node_radiation",
+      "original_score": 0.8098643000783982,
+      "final_prediction": "two_node_radiation",
+      "final_score": 0.8098643000783982,
+      "final_correct": false
+    },
+    {
+      "world": "31",
+      "truth": "two_node_linear",
+      "original_status": "confirmed",
+      "original_step": "6",
+      "original_prediction": "two_node_radiation",
+      "original_score": 0.9318651754905108,
+      "final_prediction": "two_node_linear",
+      "final_score": 0.9808692139126888,
+      "final_correct": true
+    },
+    {
+      "world": "40",
+      "truth": "two_node_radiation",
+      "original_status": "inconclusive",
+      "original_step": "8",
+      "original_prediction": "two_node_radiation",
+      "original_score": 0.8559348293287444,
+      "final_prediction": "two_node_radiation",
+      "final_score": 0.8559348293287444,
+      "final_correct": true
+    },
+    {
+      "world": "45",
+      "truth": "two_node_radiation",
+      "original_status": "confirmed",
+      "original_step": "3",
+      "original_prediction": "two_node_linear",
+      "original_score": 0.956535409955867,
+      "final_prediction": "two_node_linear",
+      "final_score": 0.6233856243693536,
+      "final_correct": false
+    }
+  ],
+  "policies": {
+    "original": {
+      "minimum_runs": 1,
+      "threshold": 0.9,
+      "calibration": {
+        "correct": 43,
+        "wrong": 4,
+        "abstained": 1,
+        "mean_runs": 2.625
+      },
+      "heldout": {
+        "correct": 41,
+        "wrong": 6,
+        "abstained": 1,
+        "mean_runs": 2.8333333333333335
+      }
+    },
+    "minimum_four_runs": {
+      "minimum_runs": 4,
+      "threshold": 0.9,
+      "calibration": {
+        "correct": 45,
+        "wrong": 2,
+        "abstained": 1,
+        "mean_runs": 4.5
+      },
+      "heldout": {
+        "correct": 43,
+        "wrong": 4,
+        "abstained": 1,
+        "mean_runs": 4.4375
+      }
+    }
+  }
+}

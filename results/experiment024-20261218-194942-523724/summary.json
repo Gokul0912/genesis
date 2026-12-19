@@ -1,0 +1,29 @@
+{
+  "seed": 20270106,
+  "calibration_worlds": 48,
+  "heldout_worlds": 48,
+  "run_budget": 8,
+  "reading_budget": 32,
+  "policies": {
+    "grid": {
+      "threshold": null,
+      "calibration_confirmed": 0,
+      "calibration_correct": 0,
+      "confirmed_correct": 0,
+      "confirmed_wrong": 0,
+      "abstained": 48,
+      "mean_runs": 8.0,
+      "mean_terminal_forecast_rmse_kelvin": 0.8749910621805438
+    },
+    "continuous": {
+      "threshold": 0.9,
+      "calibration_confirmed": 47,
+      "calibration_correct": 44,
+      "confirmed_correct": 41,
+      "confirmed_wrong": 4,
+      "abstained": 3,
+      "mean_runs": 3.25,
+      "mean_terminal_forecast_rmse_kelvin": 0.17707872080944612
+    }
+  }
+}

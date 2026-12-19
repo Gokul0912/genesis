@@ -1,0 +1,145 @@
+world,group,policy,true_structure,predicted_structure,correct,trigger,predicted_new,rmse,endpoint_simulations,seconds
+0,known,fixed,"('feedback', None)","('feedback', None)",True,,False,3.803882578522188e-05,4242,0.005030600004829466
+0,known,always_expanded,"('feedback', None)","('feedback', None)",True,,False,0.004076686864824961,131502,0.120718999998644
+0,known,residual_expansion,"('feedback', None)","('feedback', None)",True,,False,3.803882578522188e-05,4242,0.004078999976627529
+1,known,fixed,"('indirect', None)","('indirect', None)",True,,False,0.00948938560839407,4242,0.004083599953446537
+1,known,always_expanded,"('indirect', None)","('indirect', None)",True,,False,0.02586008289481656,131502,0.10910010000225157
+1,known,residual_expansion,"('indirect', None)","('indirect', None)",True,,False,0.00948938560839407,4242,0.003782799991313368
+2,known,fixed,"('parallel', None)","('parallel', None)",True,,False,0.0,4242,0.0039561999728903174
+2,known,always_expanded,"('parallel', None)","('parallel', None)",True,,False,4.6161628424246953e-05,131502,0.11547650001011789
+2,known,residual_expansion,"('parallel', None)","('parallel', None)",True,,False,0.0,4242,0.004691900045145303
+3,known,fixed,"('parallel', None)","('parallel', None)",True,,False,0.0013440128837762689,4242,0.0038864000234752893
+3,known,always_expanded,"('parallel', None)","('parallel', None)",True,,False,0.034443946610446904,131502,0.12585860001854599
+3,known,residual_expansion,"('parallel', None)","('parallel', ('sin', 'x'))",False,7,True,0.05594546190856384,28966,0.22324789996491745
+4,known,fixed,"('parallel', None)","('parallel', None)",True,,False,0.0,4242,0.004435699956957251
+4,known,always_expanded,"('parallel', None)","('parallel', None)",True,,False,6.9073783575472446e-06,131502,0.11843979998957366
+4,known,residual_expansion,"('parallel', None)","('parallel', None)",True,,False,0.0,4242,0.003870899963658303
+5,known,fixed,"('feedback', None)","('feedback', None)",True,,False,0.003938152197925463,4242,0.0033168999943882227
+5,known,always_expanded,"('feedback', None)","('feedback', None)",True,,False,0.05962538753056981,131502,0.10019139997893944
+5,known,residual_expansion,"('feedback', None)","('feedback', None)",True,,False,0.003938152197925463,4242,0.003401299996767193
+6,known,fixed,"('feedback', None)","('feedback', None)",True,,False,1.1844544109881455e-06,4242,0.0036706000100821257
+6,known,always_expanded,"('feedback', None)","('feedback', None)",True,,False,0.0023704674115077934,131502,0.10698079998837784
+6,known,residual_expansion,"('feedback', None)","('feedback', ('tanh', 'u'))",False,6,True,0.17691690150634337,39118,0.2374971999670379
+7,known,fixed,"('feedback', None)","('feedback', None)",True,,False,0.017489680155863177,4242,0.0034454999840818346
+7,known,always_expanded,"('feedback', None)","('feedback', None)",True,,False,0.00904943562814416,131502,0.10058080003364012
+7,known,residual_expansion,"('feedback', None)","('feedback', None)",True,,False,0.017489680155863177,4242,0.004137800016906112
+8,known,fixed,"('indirect', None)","('feedback', None)",False,,False,0.06623330459423198,4242,0.003316399990580976
+8,known,always_expanded,"('indirect', None)","('indirect', None)",True,,False,0.022458673043639195,131502,0.10583640000550076
+8,known,residual_expansion,"('indirect', None)","('indirect', ('tanh', 'h'))",False,7,True,0.18063065651962582,28966,0.16053509997436777
+9,known,fixed,"('parallel', None)","('parallel', None)",True,,False,1.0804097438522351e-07,4242,0.0034644000115804374
+9,known,always_expanded,"('parallel', None)","('parallel', None)",True,,False,0.022100998024540696,131502,0.09813229995779693
+9,known,residual_expansion,"('parallel', None)","('parallel', None)",True,,False,1.0804097438522351e-07,4242,0.0032739000162109733
+10,known,fixed,"('feedback', None)","('feedback', None)",True,,False,0.02639798775448835,4242,0.0032176999957300723
+10,known,always_expanded,"('feedback', None)","('feedback', None)",True,,False,0.057396313277112414,131502,0.09996919997502118
+10,known,residual_expansion,"('feedback', None)","('feedback', None)",True,,False,0.02639798775448835,4242,0.0034679999807849526
+11,known,fixed,"('indirect', None)","('indirect', None)",True,,False,0.021314067771816606,4242,0.0033740000217221677
+11,known,always_expanded,"('indirect', None)","('indirect', None)",True,,False,0.057085592077320974,131502,0.10628409998025745
+11,known,residual_expansion,"('indirect', None)","('indirect', None)",True,,False,0.021314067771816606,4242,0.0038361999904736876
+12,quadratic,fixed,"('parallel', ('product', 'h', 'h'))","('direct', None)",False,,False,0.3949149308789256,4242,0.0033258000039495528
+12,quadratic,always_expanded,"('parallel', ('product', 'h', 'h'))","('parallel', ('product', 'h', 'h'))",True,,True,0.0032989361418331873,131502,0.1038647000095807
+12,quadratic,residual_expansion,"('parallel', ('product', 'h', 'h'))","('parallel', ('product', 'h', 'h'))",True,4,True,0.0011655332777790685,55642,0.3535466999746859
+13,quadratic,fixed,"('indirect', ('product', 'h', 'h'))","('indirect', None)",False,,False,0.2817662017063699,4242,0.003415799990762025
+13,quadratic,always_expanded,"('indirect', ('product', 'h', 'h'))","('indirect', ('product', 'h', 'h'))",True,,True,1.2545057520094422e-08,131502,0.10399189998861402
+13,quadratic,residual_expansion,"('indirect', ('product', 'h', 'h'))","('indirect', ('product', 'h', 'h'))",True,6,True,5.670131638779916e-06,39118,0.23585060000186786
+14,quadratic,fixed,"('direct', ('product', 'h', 'h'))","('direct', None)",False,,False,0.46218039009669964,4242,0.004977000004146248
+14,quadratic,always_expanded,"('direct', ('product', 'h', 'h'))","('direct', ('product', 'h', 'h'))",True,,True,4.3801749212495685e-07,131502,0.11599849996855482
+14,quadratic,residual_expansion,"('direct', ('product', 'h', 'h'))","('direct', ('product', 'h', 'h'))",True,3,True,5.748611844351197e-05,62014,0.5078157000243664
+15,quadratic,fixed,"('feedback', ('product', 'h', 'h'))","('parallel', None)",False,,False,1.000525089653645,4242,0.003942100040148944
+15,quadratic,always_expanded,"('feedback', ('product', 'h', 'h'))","('feedback', ('product', 'h', 'h'))",True,,True,1.1978080752280565e-13,131502,0.11889349995180964
+15,quadratic,residual_expansion,"('feedback', ('product', 'h', 'h'))","('feedback', ('product', 'h', 'h'))",True,3,True,1.5333323792510886e-12,62014,0.4592250999994576
+16,quadratic,fixed,"('feedback', ('product', 'u', 'u'))","('feedback', None)",False,,False,0.413807902864554,4242,0.0032781000481918454
+16,quadratic,always_expanded,"('feedback', ('product', 'u', 'u'))","('feedback', ('product', 'u', 'u'))",True,,True,0.05469483494010051,131502,0.10569170000962913
+16,quadratic,residual_expansion,"('feedback', ('product', 'u', 'u'))","('feedback', ('product', 'u', 'u'))",True,4,True,0.05078090075145995,55642,0.38132049998966977
+17,quadratic,fixed,"('feedback', ('product', 'x', 'x'))","('indirect', None)",False,,False,0.5792283255909709,4242,0.0034875000128522515
+17,quadratic,always_expanded,"('feedback', ('product', 'x', 'x'))","('feedback', ('product', 'x', 'x'))",True,,True,0.06605099490238044,131502,0.10774010000750422
+17,quadratic,residual_expansion,"('feedback', ('product', 'x', 'x'))","('indirect', ('product', 'x', 'x'))",False,4,True,0.09528756541586396,55642,0.4044157999451272
+18,quadratic,fixed,"('parallel', ('product', 'h', 'h'))","('indirect', None)",False,,False,0.5011951151432686,4242,0.0035229999921284616
+18,quadratic,always_expanded,"('parallel', ('product', 'h', 'h'))","('parallel', ('product', 'h', 'h'))",True,,True,2.6701223079172386e-06,131502,0.1040880000218749
+18,quadratic,residual_expansion,"('parallel', ('product', 'h', 'h'))","('parallel', ('product', 'h', 'h'))",True,4,True,0.0014584764187641015,55642,0.3919268000172451
+19,quadratic,fixed,"('indirect', ('product', 'x', 'x'))","('feedback', None)",False,,False,0.2543833119008095,4242,0.0033783999970182776
+19,quadratic,always_expanded,"('indirect', ('product', 'x', 'x'))","('indirect', ('product', 'x', 'x'))",True,,True,0.041482874184445184,131502,0.10358900000574067
+19,quadratic,residual_expansion,"('indirect', ('product', 'x', 'x'))","('feedback', ('product', 'u', 'u'))",False,4,True,0.19476988192802366,55642,0.39288010000018403
+20,quadratic,fixed,"('parallel', ('product', 'x', 'x'))","('direct', None)",False,,False,2.512176759813983,4242,0.0032805000082589686
+20,quadratic,always_expanded,"('parallel', ('product', 'x', 'x'))","('parallel', ('product', 'x', 'x'))",True,,True,0.0,131502,0.0896185000310652
+20,quadratic,residual_expansion,"('parallel', ('product', 'x', 'x'))","('parallel', ('product', 'x', 'x'))",True,3,True,0.0,62014,0.4847311999765225
+21,quadratic,fixed,"('feedback', ('product', 'u', 'u'))","('indirect', None)",False,,False,0.7737839716625997,4242,0.004079900041688234
+21,quadratic,always_expanded,"('feedback', ('product', 'u', 'u'))","('feedback', ('product', 'u', 'u'))",True,,True,7.180496732741712e-11,131502,0.12118580000242218
+21,quadratic,residual_expansion,"('feedback', ('product', 'u', 'u'))","('feedback', ('product', 'u', 'u'))",True,4,True,7.0758890659212335e-09,55642,0.41162239998811856
+22,quadratic,fixed,"('parallel', ('product', 'h', 'h'))","('parallel', None)",False,,False,0.3382063738582534,4242,0.004056899982970208
+22,quadratic,always_expanded,"('parallel', ('product', 'h', 'h'))","('parallel', ('product', 'h', 'h'))",True,,True,4.136419236053644e-06,131502,0.113624699995853
+22,quadratic,residual_expansion,"('parallel', ('product', 'h', 'h'))","('parallel', ('product', 'h', 'h'))",True,3,True,0.002854737394318236,62014,0.44785569998202845
+23,quadratic,fixed,"('parallel', ('product', 'u', 'u'))","('parallel', None)",False,,False,0.5214912713444518,4242,0.0035031000152230263
+23,quadratic,always_expanded,"('parallel', ('product', 'u', 'u'))","('parallel', ('product', 'u', 'u'))",True,,True,0.0,131502,0.10516109998570755
+23,quadratic,residual_expansion,"('parallel', ('product', 'u', 'u'))","('parallel', ('product', 'u', 'u'))",True,1,True,0.0,70978,0.5473893999587744
+24,nonquadratic,fixed,"('indirect', ('tanh', 'u'))","('parallel', None)",False,,False,0.24631730115644188,4242,0.003389999968931079
+24,nonquadratic,always_expanded,"('indirect', ('tanh', 'u'))","('indirect', ('tanh', 'u'))",True,,True,0.02652245217862343,131502,0.09659480000846088
+24,nonquadratic,residual_expansion,"('indirect', ('tanh', 'u'))","('parallel', ('sin', 'x'))",False,7,True,0.14427144267341732,28966,0.1676978999748826
+25,nonquadratic,fixed,"('indirect', ('tanh', 'u'))","('indirect', None)",False,,False,0.19351839321177766,4242,0.0044064000248909
+25,nonquadratic,always_expanded,"('indirect', ('tanh', 'u'))","('indirect', ('tanh', 'u'))",True,,True,0.01501118342062045,131502,0.10278599994489923
+25,nonquadratic,residual_expansion,"('indirect', ('tanh', 'u'))","('indirect', None)",False,,False,0.19351839321177766,4242,0.004559299966786057
+26,nonquadratic,fixed,"('indirect', ('tanh', 'h'))","('feedback', None)",False,,False,0.19896189353134935,4242,0.003228000015951693
+26,nonquadratic,always_expanded,"('indirect', ('tanh', 'h'))","('indirect', ('sin', 'h'))",False,,True,0.028951727041697902,131502,0.1093494999804534
+26,nonquadratic,residual_expansion,"('indirect', ('tanh', 'h'))","('feedback', None)",False,,False,0.19896189353134935,4242,0.0033552999957464635
+27,nonquadratic,fixed,"('parallel', ('cube', 'x'))","('parallel', None)",False,,False,0.054319982300964624,4242,0.0030639999895356596
+27,nonquadratic,always_expanded,"('parallel', ('cube', 'x'))","('parallel', None)",False,,False,0.061402515202590185,131502,0.10836660000495613
+27,nonquadratic,residual_expansion,"('parallel', ('cube', 'x'))","('parallel', None)",False,,False,0.054319982300964624,4242,0.004079599981196225
+28,nonquadratic,fixed,"('feedback', ('sin', 'x'))","('feedback', None)",False,,False,0.07050336097182866,4242,0.0028877999866381288
+28,nonquadratic,always_expanded,"('feedback', ('sin', 'x'))","('feedback', None)",False,,False,0.07545104908946393,131502,0.09878000000026077
+28,nonquadratic,residual_expansion,"('feedback', ('sin', 'x'))","('feedback', None)",False,,False,0.07050336097182866,4242,0.0038881999789737165
+29,nonquadratic,fixed,"('indirect', ('sin', 'u'))","('indirect', None)",False,,False,0.20981748369205572,4242,0.0032068999717012048
+29,nonquadratic,always_expanded,"('indirect', ('sin', 'u'))","('feedback', ('cube', 'u'))",False,,True,0.09391551018120517,131502,0.10486979997949675
+29,nonquadratic,residual_expansion,"('indirect', ('sin', 'u'))","('feedback', ('cube', 'u'))",False,6,True,0.08431257839837399,39118,0.24996719998307526
+30,nonquadratic,fixed,"('indirect', ('cube', 'h'))","('parallel', None)",False,,False,0.9710174373316196,4242,0.004199900024104863
+30,nonquadratic,always_expanded,"('indirect', ('cube', 'h'))","('indirect', ('cube', 'h'))",True,,True,0.0,131502,0.11757379997288808
+30,nonquadratic,residual_expansion,"('indirect', ('cube', 'h'))","('indirect', ('cube', 'h'))",True,1,True,0.0,70978,0.6001679000328295
+31,nonquadratic,fixed,"('indirect', ('cube', 'u'))","('indirect', None)",False,,False,0.26006871436272344,4242,0.0034191000158898532
+31,nonquadratic,always_expanded,"('indirect', ('cube', 'u'))","('indirect', ('cube', 'u'))",True,,True,0.02883048472853084,131502,0.10771599999861792
+31,nonquadratic,residual_expansion,"('indirect', ('cube', 'u'))","('indirect', ('cube', 'u'))",True,3,True,0.02584770518419532,62014,0.4675563999917358
+32,nonquadratic,fixed,"('feedback', ('sin', 'x'))","('feedback', None)",False,,False,0.22040309244788547,4242,0.004389400011859834
+32,nonquadratic,always_expanded,"('feedback', ('sin', 'x'))","('feedback', ('tanh', 'x'))",False,,True,0.13710363351672672,131502,0.11189539998304099
+32,nonquadratic,residual_expansion,"('feedback', ('sin', 'x'))","('feedback', None)",False,,False,0.22040309244788547,4242,0.005322100012563169
+33,nonquadratic,fixed,"('indirect', ('tanh', 'h'))","('indirect', None)",False,,False,0.28177418232255064,4242,0.0030727999983355403
+33,nonquadratic,always_expanded,"('indirect', ('tanh', 'h'))","('indirect', None)",False,,False,0.21387732521605363,131502,0.10760390001814812
+33,nonquadratic,residual_expansion,"('indirect', ('tanh', 'h'))","('indirect', None)",False,,False,0.28177418232255064,4242,0.0036626000073738396
+34,nonquadratic,fixed,"('parallel', ('cube', 'h'))","('parallel', None)",False,,False,0.6752936061109848,4242,0.0034158999915234745
+34,nonquadratic,always_expanded,"('parallel', ('cube', 'h'))","('parallel', ('cube', 'h'))",True,,True,0.0,131502,0.10528509999858215
+34,nonquadratic,residual_expansion,"('parallel', ('cube', 'h'))","('parallel', ('cube', 'h'))",True,2,True,1.727914333123608e-16,67126,0.5650244999560528
+35,nonquadratic,fixed,"('parallel', ('sin', 'x'))","('parallel', None)",False,,False,0.33262520502210907,4242,0.004029199946671724
+35,nonquadratic,always_expanded,"('parallel', ('sin', 'x'))","('parallel', ('sin', 'x'))",True,,True,5.8797270092814325e-05,131502,0.11924199998611584
+35,nonquadratic,residual_expansion,"('parallel', ('sin', 'x'))","('parallel', None)",False,,False,0.33262520502210907,4242,0.004020499996840954
+36,outside_grammar,fixed,"('feedback', ('sin_sum', 'x', 'h'))","('feedback', None)",False,,False,0.5267241021731168,4242,0.004187899990938604
+36,outside_grammar,always_expanded,"('feedback', ('sin_sum', 'x', 'h'))","('feedback', ('sin', 'x'))",False,,True,0.2665522593433686,131502,0.13649520004400983
+36,outside_grammar,residual_expansion,"('feedback', ('sin_sum', 'x', 'h'))","('feedback', None)",False,,False,0.5267241021731168,4242,0.004124599974602461
+37,outside_grammar,fixed,"('direct', ('sin_sum', 'x', 'h'))","('direct', None)",False,,False,0.1676890643082539,4242,0.0055272000026889145
+37,outside_grammar,always_expanded,"('direct', ('sin_sum', 'x', 'h'))","('direct', None)",False,,False,0.15057993439812625,131502,0.10735519998706877
+37,outside_grammar,residual_expansion,"('direct', ('sin_sum', 'x', 'h'))","('direct', None)",False,,False,0.1676890643082539,4242,0.00432479998562485
+38,outside_grammar,fixed,"('indirect', ('sin_sum', 'x', 'u'))","('indirect', None)",False,,False,0.19898691282191974,4242,0.0035582000273279846
+38,outside_grammar,always_expanded,"('indirect', ('sin_sum', 'x', 'u'))","('indirect', ('cube', 'x'))",False,,True,0.2184461790787397,131502,0.10156179999466985
+38,outside_grammar,residual_expansion,"('indirect', ('sin_sum', 'x', 'u'))","('indirect', ('cube', 'x'))",False,5,True,0.18105186605890938,48010,0.3086119999643415
+39,outside_grammar,fixed,"('indirect', ('sin_sum', 'h', 'u'))","('indirect', None)",False,,False,0.22498876354275804,4242,0.0034334000083617866
+39,outside_grammar,always_expanded,"('indirect', ('sin_sum', 'h', 'u'))","('indirect', ('sin', 'h'))",False,,True,0.15627419875082263,131502,0.10456239996710792
+39,outside_grammar,residual_expansion,"('indirect', ('sin_sum', 'h', 'u'))","('indirect', ('tanh', 'h'))",False,7,True,0.1732894886154887,28966,0.17793179996078834
+40,outside_grammar,fixed,"('indirect', ('sin_sum', 'x', 'u'))","('feedback', None)",False,,False,0.3085241328218905,4242,0.004004299989901483
+40,outside_grammar,always_expanded,"('indirect', ('sin_sum', 'x', 'u'))","('feedback', None)",False,,False,0.39151200002048275,131502,0.10115800000494346
+40,outside_grammar,residual_expansion,"('indirect', ('sin_sum', 'x', 'u'))","('feedback', ('tanh', 'h'))",False,6,True,0.2632978820021725,39118,0.2714531000237912
+41,outside_grammar,fixed,"('direct', ('sin_sum', 'x', 'h'))","('direct', None)",False,,False,0.3572639089621612,4242,0.004295999999158084
+41,outside_grammar,always_expanded,"('direct', ('sin_sum', 'x', 'h'))","('direct', None)",False,,False,0.3488990985346531,131502,0.10666529997251928
+41,outside_grammar,residual_expansion,"('direct', ('sin_sum', 'x', 'h'))","('parallel', ('cube', 'u'))",False,6,True,0.34468361807233466,39118,0.246600300015416
+42,outside_grammar,fixed,"('indirect', ('sin_sum', 'h', 'u'))","('feedback', None)",False,,False,0.382727154689731,4242,0.0037116000312380493
+42,outside_grammar,always_expanded,"('indirect', ('sin_sum', 'h', 'u'))","('indirect', ('sin', 'x'))",False,,True,0.2749148600996003,131502,0.10902970004826784
+42,outside_grammar,residual_expansion,"('indirect', ('sin_sum', 'h', 'u'))","('feedback', None)",False,,False,0.382727154689731,4242,0.003355399996507913
+43,outside_grammar,fixed,"('direct', ('sin_sum', 'h', 'u'))","('direct', None)",False,,False,0.21621353369985846,4242,0.004766599973663688
+43,outside_grammar,always_expanded,"('direct', ('sin_sum', 'h', 'u'))","('direct', None)",False,,False,0.20562812797750668,131502,0.11225880001438782
+43,outside_grammar,residual_expansion,"('direct', ('sin_sum', 'h', 'u'))","('direct', ('tanh', 'u'))",False,8,True,0.15498994042103567,17554,0.09107520000543445
+44,outside_grammar,fixed,"('direct', ('sin_sum', 'h', 'u'))","('parallel', None)",False,,False,0.3508903675258005,4242,0.0033842999837361276
+44,outside_grammar,always_expanded,"('direct', ('sin_sum', 'h', 'u'))","('direct', ('sin', 'h'))",False,,True,0.18627973903453302,131502,0.1065398000064306
+44,outside_grammar,residual_expansion,"('direct', ('sin_sum', 'h', 'u'))","('direct', ('sin', 'h'))",False,7,True,0.18880170623154466,28966,0.16081120003946126
+45,outside_grammar,fixed,"('indirect', ('sin_sum', 'x', 'h'))","('indirect', None)",False,,False,0.2130464290401547,4242,0.003633100015576929
+45,outside_grammar,always_expanded,"('indirect', ('sin_sum', 'x', 'h'))","('feedback', None)",False,,False,0.20566838628239278,131502,0.1062353000161238
+45,outside_grammar,residual_expansion,"('indirect', ('sin_sum', 'x', 'h'))","('indirect', None)",False,,False,0.2130464290401547,4242,0.0033872000058181584
+46,outside_grammar,fixed,"('feedback', ('sin_sum', 'x', 'h'))","('indirect', None)",False,,False,0.3532165284214701,4242,0.0039505999884568155
+46,outside_grammar,always_expanded,"('feedback', ('sin_sum', 'x', 'h'))","('indirect', None)",False,,False,0.3708578818882173,131502,0.09843429998727515
+46,outside_grammar,residual_expansion,"('feedback', ('sin_sum', 'x', 'h'))","('indirect', ('sin', 'x'))",False,5,True,0.3115924796006844,48010,0.3442190000205301
+47,outside_grammar,fixed,"('parallel', ('sin_sum', 'x', 'h'))","('parallel', None)",False,,False,0.348837401265522,4242,0.004362500039860606
+47,outside_grammar,always_expanded,"('parallel', ('sin_sum', 'x', 'h'))","('parallel', ('sin', 'x'))",False,,True,0.2041642733181289,131502,0.1492318999953568
+47,outside_grammar,residual_expansion,"('parallel', ('sin_sum', 'x', 'h'))","('parallel', ('sin', 'x'))",False,3,True,0.2039001308685479,62014,0.4729500999674201

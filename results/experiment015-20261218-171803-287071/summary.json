@@ -1,0 +1,37 @@
+{
+  "seed": 20261227,
+  "worlds": 12,
+  "budget": 12,
+  "candidate_models": 3620,
+  "refined_structures": 24,
+  "by_measurements": {
+    "6": {
+      "discrete_bayes": {
+        "structure_correct": 0,
+        "endpoint_rmse": 0.0931157088496616,
+        "mean_a_error": 0.1765467843340968,
+        "mean_c_error": 0.15809561375781567
+      },
+      "nonlinear_least_squares": {
+        "structure_correct": 6,
+        "endpoint_rmse": 0.04663663427569861,
+        "mean_a_error": 0.05165674417186702,
+        "mean_c_error": 0.06137561313211922
+      }
+    },
+    "12": {
+      "discrete_bayes": {
+        "structure_correct": 1,
+        "endpoint_rmse": 0.08660651629324838,
+        "mean_a_error": 0.15724636955650143,
+        "mean_c_error": 0.14197464335718854
+      },
+      "nonlinear_least_squares": {
+        "structure_correct": 6,
+        "endpoint_rmse": 0.038127386388696664,
+        "mean_a_error": 0.03229430340918206,
+        "mean_c_error": 0.03744818138356008
+      }
+    }
+  }
+}

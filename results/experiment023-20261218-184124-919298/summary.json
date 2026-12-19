@@ -1,0 +1,54 @@
+{
+  "seed": 20270105,
+  "calibration_worlds": 48,
+  "heldout_worlds": 48,
+  "hypotheses": 270,
+  "possible_actions": 64,
+  "readings_per_run": 4,
+  "budget": 8,
+  "sensor_sigma_kelvin": 0.4,
+  "policies": {
+    "parameter_information": {
+      "threshold": 1.01,
+      "calibration_confirmed": 0,
+      "calibration_correct": 0,
+      "forced_correct": 17,
+      "confirmed": 0,
+      "confirmed_correct": 0,
+      "inconclusive": 48,
+      "mean_runs": 8.0,
+      "final_rmse_kelvin": 1.0393375559688354,
+      "by_runs": {
+        "1": 12,
+        "2": 16,
+        "3": 17,
+        "4": 17,
+        "5": 15,
+        "6": 17,
+        "7": 17,
+        "8": 17
+      }
+    },
+    "confirmation": {
+      "threshold": 1.01,
+      "calibration_confirmed": 0,
+      "calibration_correct": 0,
+      "forced_correct": 21,
+      "confirmed": 0,
+      "confirmed_correct": 0,
+      "inconclusive": 48,
+      "mean_runs": 8.0,
+      "final_rmse_kelvin": 1.0061410955275556,
+      "by_runs": {
+        "1": 12,
+        "2": 16,
+        "3": 18,
+        "4": 22,
+        "5": 19,
+        "6": 20,
+        "7": 19,
+        "8": 21
+      }
+    }
+  }
+}

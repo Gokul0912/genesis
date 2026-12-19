@@ -1,0 +1,15 @@
+{
+  "uniform_active": {
+    "worlds": 24,
+    "mean_queries": 2.3333333333333335,
+    "exact_laws": 24,
+    "heldout_exact": 24
+  },
+  "concept_prior_active": {
+    "worlds": 24,
+    "mean_queries": 2.3333333333333335,
+    "exact_laws": 24,
+    "heldout_exact": 24
+  },
+  "query_saving_factor": 1.0
+}

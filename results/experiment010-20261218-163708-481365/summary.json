@@ -1,0 +1,60 @@
+{
+  "seed": 20261222,
+  "budget": 6,
+  "shallow_expressions": 21,
+  "generated_expressions": 471,
+  "endpoint_actions": 81,
+  "state_actions": 64,
+  "shallow": {
+    "shallow_active": {
+      "worlds": 12,
+      "correct": 11,
+      "mean_state_rmse": 0.0020994380619425703,
+      "mean_endpoint_rmse": 0.0019088675510822812
+    },
+    "composed_random": {
+      "worlds": 12,
+      "correct": 9,
+      "mean_state_rmse": 0.05896764710370745,
+      "mean_endpoint_rmse": 0.018311174728047355
+    },
+    "composed_endpoint": {
+      "worlds": 12,
+      "correct": 10,
+      "mean_state_rmse": 0.006243049950213212,
+      "mean_endpoint_rmse": 0.006062526058592542
+    },
+    "composed_state": {
+      "worlds": 12,
+      "correct": 10,
+      "mean_state_rmse": 0.005391643172504898,
+      "mean_endpoint_rmse": 0.0028436862849926174
+    }
+  },
+  "composed": {
+    "shallow_active": {
+      "worlds": 12,
+      "correct": 0,
+      "mean_state_rmse": 0.24442625166883172,
+      "mean_endpoint_rmse": 0.21256758943292864
+    },
+    "composed_random": {
+      "worlds": 12,
+      "correct": 1,
+      "mean_state_rmse": 0.10032473551857612,
+      "mean_endpoint_rmse": 0.10934674372384807
+    },
+    "composed_endpoint": {
+      "worlds": 12,
+      "correct": 2,
+      "mean_state_rmse": 0.06843555974780031,
+      "mean_endpoint_rmse": 0.028236526813688947
+    },
+    "composed_state": {
+      "worlds": 12,
+      "correct": 5,
+      "mean_state_rmse": 0.017905930264944112,
+      "mean_endpoint_rmse": 0.0117004115655153
+    }
+  }
+}

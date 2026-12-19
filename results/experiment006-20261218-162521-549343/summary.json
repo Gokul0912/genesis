@@ -1,0 +1,94 @@
+{
+  "seed": 4905,
+  "worlds": 48,
+  "hypotheses": 42,
+  "action_count": 81,
+  "budget": 6,
+  "sensor_sigma": 0.25,
+  "by_step": {
+    "1": {
+      "random": {
+        "correct": 22,
+        "mean_rmse": 0.5914010621458993
+      },
+      "parameter_information": {
+        "correct": 25,
+        "mean_rmse": 0.45500543152003203
+      },
+      "mechanism_information": {
+        "correct": 31,
+        "mean_rmse": 0.6232025551926729
+      }
+    },
+    "2": {
+      "random": {
+        "correct": 26,
+        "mean_rmse": 0.4262603140990607
+      },
+      "parameter_information": {
+        "correct": 35,
+        "mean_rmse": 0.16467586590349695
+      },
+      "mechanism_information": {
+        "correct": 35,
+        "mean_rmse": 0.37299382373869777
+      }
+    },
+    "3": {
+      "random": {
+        "correct": 29,
+        "mean_rmse": 0.2852875136776591
+      },
+      "parameter_information": {
+        "correct": 39,
+        "mean_rmse": 0.11425876096946042
+      },
+      "mechanism_information": {
+        "correct": 41,
+        "mean_rmse": 0.299156465477749
+      }
+    },
+    "4": {
+      "random": {
+        "correct": 31,
+        "mean_rmse": 0.20258484678778074
+      },
+      "parameter_information": {
+        "correct": 38,
+        "mean_rmse": 0.08462985389942489
+      },
+      "mechanism_information": {
+        "correct": 39,
+        "mean_rmse": 0.23447134305677517
+      }
+    },
+    "5": {
+      "random": {
+        "correct": 36,
+        "mean_rmse": 0.154898359496042
+      },
+      "parameter_information": {
+        "correct": 39,
+        "mean_rmse": 0.06469427411737526
+      },
+      "mechanism_information": {
+        "correct": 40,
+        "mean_rmse": 0.19518668916872958
+      }
+    },
+    "6": {
+      "random": {
+        "correct": 41,
+        "mean_rmse": 0.12607027406467775
+      },
+      "parameter_information": {
+        "correct": 41,
+        "mean_rmse": 0.05600623371099898
+      },
+      "mechanism_information": {
+        "correct": 39,
+        "mean_rmse": 0.1464389905179175
+      }
+    }
+  }
+}

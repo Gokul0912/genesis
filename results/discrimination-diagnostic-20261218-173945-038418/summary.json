@@ -1,0 +1,49 @@
+{
+  "source": "experiment018-20261218-173607-199502",
+  "failure_histories": 6,
+  "new_measurements": 0,
+  "methods": {
+    "nominal": {
+      "mean_nominal_gap_sigma": 1.121007076535453,
+      "mean_profile_gap_sigma": 1.0042753710174328,
+      "mean_exact_profile_gain_1": 1.354444395725307,
+      "mean_exact_profile_gain_4": 3.4119960174662247,
+      "mean_exact_profile_gain_8": 4.661207047257497,
+      "mean_exact_profile_gain_16": 5.875418829183663,
+      "mean_exact_profile_gain_32": 7.081204383171721,
+      "histories_gain_at_least_9_after_1": 0,
+      "histories_gain_at_least_9_after_4": 0,
+      "histories_gain_at_least_9_after_8": 2,
+      "histories_gain_at_least_9_after_16": 2,
+      "histories_gain_at_least_9_after_32": 2
+    },
+    "profile": {
+      "mean_nominal_gap_sigma": 1.1174113874660943,
+      "mean_profile_gap_sigma": 1.0061213633422463,
+      "mean_exact_profile_gain_1": 1.35669124649215,
+      "mean_exact_profile_gain_4": 3.4586985063395415,
+      "mean_exact_profile_gain_8": 4.76632677486707,
+      "mean_exact_profile_gain_16": 6.050691493323932,
+      "mean_exact_profile_gain_32": 7.314811832159864,
+      "histories_gain_at_least_9_after_1": 0,
+      "histories_gain_at_least_9_after_4": 0,
+      "histories_gain_at_least_9_after_8": 2,
+      "histories_gain_at_least_9_after_16": 2,
+      "histories_gain_at_least_9_after_32": 2
+    },
+    "diverse_profile_batch": {
+      "mean_nominal_gap_sigma": 1.1190293789051753,
+      "mean_profile_gap_sigma": 1.0061730906880857,
+      "mean_exact_profile_gain_1": 1.3568752942099829,
+      "mean_exact_profile_gain_4": 3.8486084822548694,
+      "mean_exact_profile_gain_8": 6.590106873168711,
+      "mean_exact_profile_gain_16": 11.978519374964584,
+      "mean_exact_profile_gain_32": 22.006825526744166,
+      "histories_gain_at_least_9_after_1": 0,
+      "histories_gain_at_least_9_after_4": 0,
+      "histories_gain_at_least_9_after_8": 2,
+      "histories_gain_at_least_9_after_16": 3,
+      "histories_gain_at_least_9_after_32": 4
+    }
+  }
+}

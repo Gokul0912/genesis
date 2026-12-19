@@ -1,0 +1,143 @@
+{
+  "seed": 20261219,
+  "worlds": 96,
+  "hypotheses": 42,
+  "actions": 81,
+  "budget": 6,
+  "design_cases": 20,
+  "heldout_cases": 20,
+  "by_step": {
+    "1": {
+      "random": {
+        "correct": 44,
+        "mean_rmse": 0.596596470370926
+      },
+      "parameter_information": {
+        "correct": 52,
+        "mean_rmse": 0.42547282323287455
+      },
+      "mechanism_information": {
+        "correct": 57,
+        "mean_rmse": 0.6417392943336883
+      },
+      "prediction_only": {
+        "correct": 52,
+        "mean_rmse": 0.42547282323287455
+      },
+      "joint": {
+        "correct": 52,
+        "mean_rmse": 0.42547282323287455
+      }
+    },
+    "2": {
+      "random": {
+        "correct": 47,
+        "mean_rmse": 0.43580512226494666
+      },
+      "parameter_information": {
+        "correct": 66,
+        "mean_rmse": 0.18783357135550693
+      },
+      "mechanism_information": {
+        "correct": 72,
+        "mean_rmse": 0.39293730900897755
+      },
+      "prediction_only": {
+        "correct": 68,
+        "mean_rmse": 0.16576298487200586
+      },
+      "joint": {
+        "correct": 64,
+        "mean_rmse": 0.1876002187092892
+      }
+    },
+    "3": {
+      "random": {
+        "correct": 67,
+        "mean_rmse": 0.3332848436661758
+      },
+      "parameter_information": {
+        "correct": 74,
+        "mean_rmse": 0.10996809361431069
+      },
+      "mechanism_information": {
+        "correct": 87,
+        "mean_rmse": 0.3368613308786941
+      },
+      "prediction_only": {
+        "correct": 72,
+        "mean_rmse": 0.10066738681518221
+      },
+      "joint": {
+        "correct": 73,
+        "mean_rmse": 0.11263560644419283
+      }
+    },
+    "4": {
+      "random": {
+        "correct": 72,
+        "mean_rmse": 0.23241539055030658
+      },
+      "parameter_information": {
+        "correct": 78,
+        "mean_rmse": 0.07500127539325545
+      },
+      "mechanism_information": {
+        "correct": 87,
+        "mean_rmse": 0.2924906036118656
+      },
+      "prediction_only": {
+        "correct": 75,
+        "mean_rmse": 0.0853487801332138
+      },
+      "joint": {
+        "correct": 78,
+        "mean_rmse": 0.08469571798237685
+      }
+    },
+    "5": {
+      "random": {
+        "correct": 73,
+        "mean_rmse": 0.1683747123682858
+      },
+      "parameter_information": {
+        "correct": 79,
+        "mean_rmse": 0.07203258363827081
+      },
+      "mechanism_information": {
+        "correct": 83,
+        "mean_rmse": 0.23649300537697118
+      },
+      "prediction_only": {
+        "correct": 80,
+        "mean_rmse": 0.061850722427517414
+      },
+      "joint": {
+        "correct": 79,
+        "mean_rmse": 0.056257440858128206
+      }
+    },
+    "6": {
+      "random": {
+        "correct": 74,
+        "mean_rmse": 0.13636650764328437
+      },
+      "parameter_information": {
+        "correct": 81,
+        "mean_rmse": 0.051331971746174855
+      },
+      "mechanism_information": {
+        "correct": 88,
+        "mean_rmse": 0.20520617344835176
+      },
+      "prediction_only": {
+        "correct": 84,
+        "mean_rmse": 0.04470326853538279
+      },
+      "joint": {
+        "correct": 83,
+        "mean_rmse": 0.04706127192489121
+      }
+    }
+  }
+}

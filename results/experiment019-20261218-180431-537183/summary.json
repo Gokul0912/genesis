@@ -1,0 +1,82 @@
+{
+  "seed": 20270101,
+  "worlds": 12,
+  "budget": 24,
+  "structures": 904,
+  "parameter_grid": 63,
+  "design_menu": 256,
+  "by_measurements": {
+    "6": {
+      "parameter_information": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 5.166666666666667,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.021450057918596815
+      },
+      "profile_batch": {
+        "correct": 6,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 5.166666666666667,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.021450057918596815
+      }
+    },
+    "12": {
+      "parameter_information": {
+        "correct": 8,
+        "retained": 12,
+        "plausible_retained": 11,
+        "mean_plausible": 2.6666666666666665,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.011556688528001865
+      },
+      "profile_batch": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 2.6666666666666665,
+        "mean_batch_measurements": 2.6666666666666665,
+        "endpoint_rmse": 0.014076309581788656
+      }
+    },
+    "18": {
+      "parameter_information": {
+        "correct": 9,
+        "retained": 12,
+        "plausible_retained": 11,
+        "mean_plausible": 2.25,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.01138269617306601
+      },
+      "profile_batch": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 2.3333333333333335,
+        "mean_batch_measurements": 5.833333333333333,
+        "endpoint_rmse": 0.01095782193127257
+      }
+    },
+    "24": {
+      "parameter_information": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 2.0,
+        "mean_batch_measurements": 0.0,
+        "endpoint_rmse": 0.007934113295759106
+      },
+      "profile_batch": {
+        "correct": 10,
+        "retained": 12,
+        "plausible_retained": 12,
+        "mean_plausible": 1.9166666666666667,
+        "mean_batch_measurements": 8.166666666666666,
+        "endpoint_rmse": 0.011845140064621422
+      }
+    }
+  }
+}

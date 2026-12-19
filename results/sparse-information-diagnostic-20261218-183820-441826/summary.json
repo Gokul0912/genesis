@@ -1,0 +1,26 @@
+{
+  "source": "sparse-replay-20261218-183632-022425",
+  "new_measurements": 0,
+  "failures": [
+    {
+      "world": 0,
+      "readings": 24,
+      "truth": "(('+', 'u', ('sin', ('tanh', 'h'))), 0.35, 0.6581851664546094, 0.4328348354025898)",
+      "closest_rival": "(('+', 'u', ('tanh', 'h')), 0.35, np.float64(0.6120858827262039), np.float64(0.4880562235851097))",
+      "noiseless_rms_gap": 0.021688386524842767,
+      "expected_kl_true_to_rival": 0.8819627857695028,
+      "expected_kl_rival_to_true": 0.8819826159312745,
+      "observed_log_likelihood_ratio": -3.807692587730882
+    },
+    {
+      "world": 2,
+      "readings": 24,
+      "truth": "(('*', ('sin', 'h'), ('tanh', 'u')), -0.35, 0.6173465549322157, 0.3616191545336989)",
+      "closest_rival": "(('*', ('sin', 'h'), ('sin', 'u')), -0.35, np.float64(0.5975008532961206), np.float64(0.3857738155447495))",
+      "noiseless_rms_gap": 0.02528110133408228,
+      "expected_kl_true_to_rival": 1.198323152673286,
+      "expected_kl_rival_to_true": 1.1983628179543584,
+      "observed_log_likelihood_ratio": -1.0344603833028434
+    }
+  ]
+}

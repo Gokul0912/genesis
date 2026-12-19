@@ -1,0 +1,73 @@
+{
+  "source_success": 6,
+  "source_worlds": 9,
+  "source_candidates": 91800,
+  "source_seconds": 1.1782271000556648,
+  "concepts": [
+    "('*', 'x', 'y')",
+    "('+', 'x', 'y')",
+    "('exp', ('*', 'x', 'y'))",
+    "('sin', ('+', 'x', 'y'))"
+  ],
+  "budget": 25000,
+  "all": {
+    "enumeration": {
+      "exact": 18,
+      "worlds": 18,
+      "candidates": 77975,
+      "seconds": 0.955851899983827
+    },
+    "beam48": {
+      "exact": 12,
+      "worlds": 18,
+      "candidates": 163605,
+      "seconds": 2.6735625001601875
+    },
+    "genesis": {
+      "exact": 15,
+      "worlds": 18,
+      "candidates": 163012,
+      "seconds": 2.151980399969034
+    }
+  },
+  "related": {
+    "enumeration": {
+      "exact": 9,
+      "worlds": 9,
+      "candidates": 58357,
+      "seconds": 0.7162118999985978
+    },
+    "beam48": {
+      "exact": 3,
+      "worlds": 9,
+      "candidates": 151730,
+      "seconds": 2.459940400091
+    },
+    "genesis": {
+      "exact": 6,
+      "worlds": 9,
+      "candidates": 75426,
+      "seconds": 1.0248160999035463
+    }
+  },
+  "unseen_mechanism": {
+    "enumeration": {
+      "exact": 9,
+      "worlds": 9,
+      "candidates": 19618,
+      "seconds": 0.23963999998522922
+    },
+    "beam48": {
+      "exact": 9,
+      "worlds": 9,
+      "candidates": 11875,
+      "seconds": 0.21362210006918758
+    },
+    "genesis": {
+      "exact": 9,
+      "worlds": 9,
+      "candidates": 87586,
+      "seconds": 1.1271643000654876
+    }
+  }
+}

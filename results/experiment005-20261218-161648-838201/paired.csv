@@ -1,0 +1,73 @@
+world,group,method,target,recovered,route,candidates,seconds,heldout_exact
+0,related,primitive,"('*', ('exp', ('*', 'x', 'y')), 1)","('exp', ('*', 'x', 'y'))",primitive,120,0.0013758999994024634,True
+0,related,unconditional,"('*', ('exp', ('*', 'x', 'y')), 1)","('exp', ('*', 'x', 'y'))",unconditional,8,8.969998452812433e-05,True
+0,related,adaptive,"('*', ('exp', ('*', 'x', 'y')), 1)","('exp', ('*', 'x', 'y'))",direct_reuse,23,0.0002633000258356333,True
+1,related,primitive,"('+', ('*', 'y', 1), ('exp', ('*', 'x', 'y')))","('+', 'y', ('exp', ('*', 'x', 'y')))",primitive,1907,0.022584900027140975,True
+1,related,unconditional,"('+', ('*', 'y', 1), ('exp', ('*', 'x', 'y')))","('+', 'y', ('exp', ('*', 'x', 'y')))",unconditional,69,0.0007745999610051513,True
+1,related,adaptive,"('+', ('*', 'y', 1), ('exp', ('*', 'x', 'y')))","('+', 'y', ('exp', ('*', 'x', 'y')))",direct_reuse,26,0.0002680000034160912,True
+2,related,primitive,"('*', ('+', 2, 2), ('inv', ('+', ('*', 'x', 'x'), 2)))",None,primitive,25000,0.3325318000279367,False
+2,related,unconditional,"('*', ('+', 2, 2), ('inv', ('+', ('*', 'x', 'x'), 2)))",None,unconditional,25000,0.33745750004891306,False
+2,related,adaptive,"('*', ('+', 2, 2), ('inv', ('+', ('*', 'x', 'x'), 2)))",None,primitive_fallback,25000,0.3394226999953389,False
+3,related,primitive,"('+', ('inv', ('+', ('*', 'x', 'x'), 2)), -1)",None,primitive,25000,0.34790069999871776,False
+3,related,unconditional,"('+', ('inv', ('+', ('*', 'x', 'x'), 2)), -1)",None,unconditional,25000,0.34408409998286515,False
+3,related,adaptive,"('+', ('inv', ('+', ('*', 'x', 'x'), 2)), -1)",None,primitive_fallback,25000,0.34354530001292005,False
+4,related,primitive,"('+', ('+', 'x', -1), ('exp', ('*', 'x', 'y')))","('+', 'x', ('+', ('exp', ('*', 'x', 'y')), -1))",primitive,18526,0.24935290002031252,True
+4,related,unconditional,"('+', ('+', 'x', -1), ('exp', ('*', 'x', 'y')))","('+', 'x', ('+', ('exp', ('*', 'x', 'y')), -1))",unconditional,614,0.007531800016295165,True
+4,related,adaptive,"('+', ('+', 'x', -1), ('exp', ('*', 'x', 'y')))","('+', 'x', ('+', ('exp', ('*', 'x', 'y')), -1))",primitive_fallback,18570,0.24297700001625344,True
+5,related,primitive,"('+', 'y', ('inv', ('+', ('*', 'x', 'x'), 2)))","('+', 'y', ('inv', ('+', ('*', 'x', 'x'), 2)))",primitive,20812,0.31644259998574853,True
+5,related,unconditional,"('+', 'y', ('inv', ('+', ('*', 'x', 'x'), 2)))",None,unconditional,25000,0.33585760003188625,False
+5,related,adaptive,"('+', 'y', ('inv', ('+', ('*', 'x', 'x'), 2)))","('+', 'y', ('inv', ('+', ('*', 'x', 'x'), 2)))",primitive_fallback,20856,0.26791530003538355,True
+6,related,primitive,"('+', ('+', 'x', 'x'), ('inv', ('+', ('*', 'x', 'x'), 2)))",None,primitive,25000,0.33238099998561665,False
+6,related,unconditional,"('+', ('+', 'x', 'x'), ('inv', ('+', ('*', 'x', 'x'), 2)))",None,unconditional,25000,0.3465507999644615,False
+6,related,adaptive,"('+', ('+', 'x', 'x'), ('inv', ('+', ('*', 'x', 'x'), 2)))",None,primitive_fallback,25000,0.3421147000044584,False
+7,related,primitive,"('*', 'y', ('sin', ('+', 'x', 'y')))","('*', 'y', ('sin', ('+', 'x', 'y')))",primitive,1900,0.02498119999654591,True
+7,related,unconditional,"('*', 'y', ('sin', ('+', 'x', 'y')))","('*', 'y', ('sin', ('+', 'x', 'y')))",unconditional,72,0.0010609999881125987,True
+7,related,adaptive,"('*', 'y', ('sin', ('+', 'x', 'y')))","('*', 'y', ('sin', ('+', 'x', 'y')))",direct_reuse,38,0.0003940000315196812,True
+8,related,primitive,"('*', ('*', 'x', 2), ('exp', ('*', 'x', 'y')))","('*', 'x', ('*', ('exp', ('*', 'x', 'y')), 2))",primitive,17885,0.23538520000874996,True
+8,related,unconditional,"('*', ('*', 'x', 2), ('exp', ('*', 'x', 'y')))","('*', 'x', ('*', ('exp', ('*', 'x', 'y')), 2))",unconditional,601,0.007160099979955703,True
+8,related,adaptive,"('*', ('*', 'x', 2), ('exp', ('*', 'x', 'y')))","('*', 'x', ('*', ('exp', ('*', 'x', 'y')), 2))",primitive_fallback,17929,0.23558500001672655,True
+9,related,primitive,"('+', ('+', 'y', 'y'), ('exp', ('*', 'x', 'y')))","('+', 'y', ('+', 'y', ('exp', ('*', 'x', 'y'))))",primitive,22158,0.28747979999752715,True
+9,related,unconditional,"('+', ('+', 'y', 'y'), ('exp', ('*', 'x', 'y')))","('+', 'y', ('+', 'y', ('exp', ('*', 'x', 'y'))))",unconditional,748,0.009795400022994727,True
+9,related,adaptive,"('+', ('+', 'y', 'y'), ('exp', ('*', 'x', 'y')))","('+', 'y', ('+', 'y', ('exp', ('*', 'x', 'y'))))",primitive_fallback,22202,0.29612539999652654,True
+10,related,primitive,"('+', ('*', -1, 2), ('sin', ('+', 'x', 'y')))",None,primitive,25000,0.3414115000050515,False
+10,related,unconditional,"('+', ('*', -1, 2), ('sin', ('+', 'x', 'y')))","('+', ('+', ('sin', ('+', 'x', 'y')), -1), -1)",unconditional,1346,0.015576699981465936,True
+10,related,adaptive,"('+', ('*', -1, 2), ('sin', ('+', 'x', 'y')))",None,primitive_fallback,25000,1.3143879999988712,False
+11,related,primitive,"('*', ('+', 'x', -1), ('sin', ('+', 'x', 'y')))",None,primitive,25000,0.601792800007388,False
+11,related,unconditional,"('*', ('+', 'x', -1), ('sin', ('+', 'x', 'y')))","('*', ('+', 'x', -1), ('sin', ('+', 'x', 'y')))",unconditional,1983,0.04265730001498014,True
+11,related,adaptive,"('*', ('+', 'x', -1), ('sin', ('+', 'x', 'y')))",None,primitive_fallback,25000,0.5545707000419497,False
+12,unrelated,primitive,"('*', 'y', ('sin', ('*', 'y', 'y')))","('*', 'y', ('sin', ('*', 'y', 'y')))",primitive,1940,0.04403950000414625,True
+12,unrelated,unconditional,"('*', 'y', ('sin', ('*', 'y', 'y')))","('*', 'y', ('sin', ('*', 'y', 'y')))",unconditional,8612,0.1964715999783948,True
+12,unrelated,adaptive,"('*', 'y', ('sin', ('*', 'y', 'y')))","('*', 'y', ('sin', ('*', 'y', 'y')))",primitive_fallback,1984,0.0423941999906674,True
+13,unrelated,primitive,"('+', ('*', 'y', 2), ('inv', ('+', 'y', 2)))","('+', 'y', ('+', 'y', ('inv', ('+', 'y', 2))))",primitive,22246,0.4871821000124328,True
+13,unrelated,unconditional,"('+', ('*', 'y', 2), ('inv', ('+', 'y', 2)))",None,unconditional,25000,0.489818700007163,False
+13,unrelated,adaptive,"('+', ('*', 'y', 2), ('inv', ('+', 'y', 2)))","('+', 'y', ('+', 'y', ('inv', ('+', 'y', 2))))",primitive_fallback,22290,0.3787653999752365,True
+14,unrelated,primitive,"('+', ('exp', ('*', 'y', 2)), 2)","('+', ('exp', ('+', 'y', 'y')), 2)",primitive,3011,0.05036279995692894,True
+14,unrelated,unconditional,"('+', ('exp', ('*', 'y', 2)), 2)","('+', ('exp', ('+', 'y', 'y')), 2)",unconditional,13643,0.23099030001321808,True
+14,unrelated,adaptive,"('+', ('exp', ('*', 'y', 2)), 2)","('+', ('exp', ('+', 'y', 'y')), 2)",primitive_fallback,3055,0.0492822999949567,True
+15,unrelated,primitive,"('*', ('+', -1, 2), ('inv', ('+', 'x', 'y')))","('inv', ('+', 'x', 'y'))",primitive,118,0.0017204000032506883,True
+15,unrelated,unconditional,"('*', ('+', -1, 2), ('inv', ('+', 'x', 'y')))","('inv', ('+', 'x', 'y'))",unconditional,30,0.0005560999852605164,True
+15,unrelated,adaptive,"('*', ('+', -1, 2), ('inv', ('+', 'x', 'y')))","('inv', ('+', 'x', 'y'))",primitive_fallback,162,0.002719599986448884,True
+16,unrelated,primitive,"('+', ('inv', ('*', 'y', 1)), 1)","('+', ('inv', 'y'), 1)",primitive,298,0.004055699973832816,True
+16,unrelated,unconditional,"('+', ('inv', ('*', 'y', 1)), 1)","('+', ('inv', 'y'), 1)",unconditional,846,0.012449699977878481,True
+16,unrelated,adaptive,"('+', ('inv', ('*', 'y', 1)), 1)","('+', ('inv', 'y'), 1)",primitive_fallback,342,0.004999500000849366,True
+17,unrelated,primitive,"('*', ('inv', ('*', 'y', 1)), 2)","('*', ('inv', 'y'), 2)",primitive,361,0.00514109997311607,True
+17,unrelated,unconditional,"('*', ('inv', ('*', 'y', 1)), 2)","('*', ('inv', 'y'), 2)",unconditional,1029,0.015799299988429993,True
+17,unrelated,adaptive,"('*', ('inv', ('*', 'y', 1)), 2)","('*', ('inv', 'y'), 2)",primitive_fallback,405,0.00553379999473691,True
+18,unrelated,primitive,"('+', ('sin', ('*', 'y', 2)), 1)","('+', ('sin', ('+', 'y', 'y')), 1)",primitive,2471,0.043053200002759695,True
+18,unrelated,unconditional,"('+', ('sin', ('*', 'y', 2)), 1)","('+', ('sin', ('+', 'y', 'y')), 1)",unconditional,11123,0.19377089996123686,True
+18,unrelated,adaptive,"('+', ('sin', ('*', 'y', 2)), 1)","('+', ('sin', ('+', 'y', 'y')), 1)",primitive_fallback,2515,0.03899269999237731,True
+19,unrelated,primitive,"('+', ('*', 'y', 1), ('exp', ('+', 'x', 'y')))","('+', 'y', ('exp', ('+', 'x', 'y')))",primitive,1901,0.030675799993332475,True
+19,unrelated,unconditional,"('+', ('*', 'y', 1), ('exp', ('+', 'x', 'y')))","('+', 'y', ('exp', ('+', 'x', 'y')))",unconditional,684,0.010887000011280179,True
+19,unrelated,adaptive,"('+', ('*', 'y', 1), ('exp', ('+', 'x', 'y')))","('+', 'y', ('exp', ('+', 'x', 'y')))",primitive_fallback,1945,0.030725999968126416,True
+20,unrelated,primitive,"('*', ('*', 'x', 1), ('exp', ('*', 'y', 'y')))","('*', 'x', ('exp', ('*', 'y', 'y')))",primitive,1404,0.021754999994300306,True
+20,unrelated,unconditional,"('*', ('*', 'x', 1), ('exp', ('*', 'y', 'y')))","('*', 'x', ('exp', ('*', 'y', 'y')))",unconditional,6096,0.09762710001086816,True
+20,unrelated,adaptive,"('*', ('*', 'x', 1), ('exp', ('*', 'y', 'y')))","('*', 'x', ('exp', ('*', 'y', 'y')))",primitive_fallback,1448,0.021470999985467643,True
+21,unrelated,primitive,"('*', 'y', ('sin', ('*', 'y', 1)))","('*', 'y', ('sin', 'y'))",primitive,233,0.0032495000050403178,True
+21,unrelated,unconditional,"('*', 'y', ('sin', ('*', 'y', 1)))","('*', 'y', ('sin', 'y'))",unconditional,661,0.009851799986790866,True
+21,unrelated,adaptive,"('*', 'y', ('sin', ('*', 'y', 1)))","('*', 'y', ('sin', 'y'))",primitive_fallback,277,0.004233400046359748,True
+22,unrelated,primitive,"('*', ('inv', ('+', 'y', 1)), -1)","('inv', ('*', ('+', 'y', 1), -1))",primitive,1271,0.01880469999741763,True
+22,unrelated,unconditional,"('*', ('inv', ('+', 'y', 1)), -1)","('inv', ('*', ('+', 'y', 1), -1))",unconditional,4503,0.06723689998034388,True
+22,unrelated,adaptive,"('*', ('inv', ('+', 'y', 1)), -1)","('inv', ('*', ('+', 'y', 1), -1))",primitive_fallback,1315,0.020322500029578805,True
+23,unrelated,primitive,"('*', ('*', 'y', 'y'), ('exp', ('*', 'y', 2)))","('*', 'y', ('*', 'y', ('exp', ('+', 'y', 'y'))))",primitive,22215,0.369723999989219,True
+23,unrelated,unconditional,"('*', ('*', 'y', 'y'), ('exp', ('*', 'y', 2)))",None,unconditional,25000,0.4339299999992363,False
+23,unrelated,adaptive,"('*', ('*', 'y', 'y'), ('exp', ('*', 'y', 2)))","('*', 'y', ('*', 'y', ('exp', ('+', 'y', 'y'))))",primitive_fallback,22259,0.37858499999856576,True

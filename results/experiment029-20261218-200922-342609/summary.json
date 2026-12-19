@@ -1,0 +1,77 @@
+{
+  "seed": 20270113,
+  "worlds": 96,
+  "baseline_minimum_runs": 4,
+  "contrast_minimum_runs": 2,
+  "threshold": 0.9,
+  "probe_heater_watts": [
+    [
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      0.0,
+      0.0
+    ],
+    [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "calibration": {
+    "worlds": 64,
+    "cutoff": 0.7,
+    "confirmed": 32,
+    "correct": 29
+  },
+  "arms": {
+    "baseline": {
+      "correct": 82,
+      "wrong": 7,
+      "abstained": 7,
+      "mean_runs": 4.53125,
+      "run_budget": 8,
+      "reading_budget": 32,
+      "correct_if_always_choose_leader": 86,
+      "total_readings": 1740,
+      "mean_readings": 18.125,
+      "radiation_confusions": 7
+    },
+    "temperature_contrast": {
+      "correct": 30,
+      "wrong": 1,
+      "abstained": 65,
+      "mean_runs": 2.0,
+      "run_budget": 2,
+      "reading_budget": 8,
+      "correct_if_always_choose_leader": 67,
+      "total_readings": 768,
+      "mean_readings": 8.0,
+      "radiation_confusions": 1
+    },
+    "calibrated_contrast": {
+      "correct": 47,
+      "wrong": 3,
+      "abstained": 46,
+      "mean_runs": 2.0,
+      "run_budget": 2,
+      "reading_budget": 8,
+      "correct_if_always_choose_leader": 67,
+      "total_readings": 768,
+      "mean_readings": 8.0,
+      "radiation_confusions": 3
+    }
+  },
+  "paired": {
+    "improved": 8,
+    "regressed": 43
+  }
+}

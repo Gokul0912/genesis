@@ -1,0 +1,125 @@
+{
+  "seed": 20261221,
+  "known_models": 42,
+  "expanded_models": 1260,
+  "retained": 32,
+  "budget": 8,
+  "threshold": 14.4175,
+  "full_setup_seconds": 0.586903799965512,
+  "known": {
+    "fixed": {
+      "worlds": 12,
+      "correct": 11,
+      "predicted_new": 0,
+      "triggered": 0,
+      "mean_rmse": 0.012187160190638875,
+      "mean_endpoint_simulations": 4242.0,
+      "seconds": 0.0451979999197647
+    },
+    "always_expanded": {
+      "worlds": 12,
+      "correct": 12,
+      "predicted_new": 0,
+      "triggered": 0,
+      "mean_rmse": 0.02454338769747544,
+      "mean_endpoint_simulations": 131502.0,
+      "seconds": 1.3075689999386668
+    },
+    "residual_expansion": {
+      "worlds": 12,
+      "correct": 9,
+      "predicted_new": 3,
+      "triggered": 3,
+      "mean_rmse": 0.041013370024148364,
+      "mean_endpoint_simulations": 11269.0,
+      "seconds": 0.6558219998842105
+    }
+  },
+  "quadratic": {
+    "fixed": {
+      "worlds": 12,
+      "correct": 0,
+      "predicted_new": 0,
+      "triggered": 0,
+      "mean_rmse": 0.6694716370428776,
+      "mean_endpoint_simulations": 4242.0,
+      "seconds": 0.04424810013733804
+    },
+    "always_expanded": {
+      "worlds": 12,
+      "correct": 12,
+      "predicted_new": 12,
+      "triggered": 0,
+      "mean_rmse": 0.013794574778731474,
+      "mean_endpoint_simulations": 131502.0,
+      "seconds": 1.293447499978356
+    },
+    "residual_expansion": {
+      "worlds": 12,
+      "correct": 10,
+      "predicted_new": 12,
+      "triggered": 12,
+      "mean_rmse": 0.028865021542809472,
+      "mean_endpoint_simulations": 57667.0,
+      "seconds": 5.018579999858048
+    }
+  },
+  "nonquadratic": {
+    "fixed": {
+      "worlds": 12,
+      "correct": 0,
+      "predicted_new": 0,
+      "triggered": 0,
+      "mean_rmse": 0.3095517210385243,
+      "mean_endpoint_simulations": 4242.0,
+      "seconds": 0.042709399946033955
+    },
+    "always_expanded": {
+      "worlds": 12,
+      "correct": 6,
+      "predicted_new": 9,
+      "triggered": 0,
+      "mean_rmse": 0.0567603898204671,
+      "mean_endpoint_simulations": 131502.0,
+      "seconds": 1.2900628998759203
+    },
+    "residual_expansion": {
+      "worlds": 12,
+      "correct": 3,
+      "predicted_new": 5,
+      "triggered": 5,
+      "mean_rmse": 0.133878153005371,
+      "mean_endpoint_simulations": 24824.666666666668,
+      "seconds": 2.0793014998780563
+    }
+  },
+  "outside_grammar": {
+    "fixed": {
+      "worlds": 12,
+      "correct": 0,
+      "predicted_new": 0,
+      "triggered": 0,
+      "mean_rmse": 0.30409235827271974,
+      "mean_endpoint_simulations": 4242.0,
+      "seconds": 0.04881570005090907
+    },
+    "always_expanded": {
+      "worlds": 12,
+      "correct": 0,
+      "predicted_new": 6,
+      "triggered": 0,
+      "mean_rmse": 0.24831474489388103,
+      "mean_endpoint_simulations": 131502.0,
+      "seconds": 1.3395277000381611
+    },
+    "residual_expansion": {
+      "worlds": 12,
+      "correct": 0,
+      "predicted_new": 8,
+      "triggered": 8,
+      "mean_rmse": 0.2593161551734979,
+      "mean_endpoint_simulations": 27393.666666666668,
+      "seconds": 2.0888446999597363
+    }
+  }
+}

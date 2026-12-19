@@ -1,0 +1,50 @@
+{
+  "seed": 20270108,
+  "worlds": 48,
+  "run_budget": 8,
+  "reading_budget": 32,
+  "minimum_runs": 4,
+  "threshold": 0.9,
+  "probe_heater_watts": [
+    [
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      0.0,
+      0.0
+    ],
+    [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "arms": {
+    "baseline": {
+      "correct": 45,
+      "wrong": 3,
+      "abstained": 0,
+      "mean_runs": 4.645833333333333,
+      "radiation_confusions": 3
+    },
+    "temperature_contrast": {
+      "correct": 46,
+      "wrong": 1,
+      "abstained": 1,
+      "mean_runs": 4.3125,
+      "radiation_confusions": 1
+    }
+  },
+  "paired": {
+    "improved": 2,
+    "regressed": 1
+  }
+}

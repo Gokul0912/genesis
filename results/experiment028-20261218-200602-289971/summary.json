@@ -1,0 +1,33 @@
+{
+  "seed": 20270111,
+  "worlds": 96,
+  "calibration": {
+    "worlds": 64,
+    "cutoff": 0.5,
+    "correct": 61,
+    "confirmed": 64
+  },
+  "arms": {
+    "baseline": {
+      "correct": 85,
+      "wrong": 5,
+      "abstained": 6,
+      "total_runs": 434,
+      "total_readings": 1736
+    },
+    "temperature_contrast": {
+      "correct": 83,
+      "wrong": 2,
+      "abstained": 11,
+      "total_runs": 384,
+      "total_readings": 1536
+    },
+    "calibrated_contrast": {
+      "correct": 92,
+      "wrong": 4,
+      "abstained": 0,
+      "total_runs": 384,
+      "total_readings": 1536
+    }
+  }
+}
